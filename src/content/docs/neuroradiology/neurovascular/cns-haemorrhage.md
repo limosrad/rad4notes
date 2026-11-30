@@ -68,6 +68,8 @@ Spetzler-Martin classification for AVM haemorrhage risk
     - Consider endovascular &plusmn; stereotactic radiosurgery
 :::
 
+## AV fistulas
+
 :::trivia
 
 Classification of dAVFs
@@ -78,6 +80,19 @@ Classification of dAVFs
 | Aggressive | II: Drains to dural sinus; CVR present<br> III: Direct drainage to cortical veins or to isolated dural sinus segment | IIb: Drains to dural sinus, no sinus reflux; CVR present<br> III: Direct drainage to cortical veins; no venous ectasia <br> IV: Direct drainage to cortical veins + venous ectasia <br> V: Spinal perimedullary venous drainage |
 
 :::
+
+Classification of spinal AV malformations (Takai)
+
+| Class | Definition | Description |
+| --- | --- | --- |
+| I | Dural | Fistula at dural sleeve of nerve root, radiculomeningeal artery &rarr; spinal perimedullary veins |
+| II | Glomus (AVM) | Intramedullary compact nidus, anterior and posterior spinal arteries |
+| III | Juvenile = metameric (AVM) | Intramedullary + extradural diffuse nidus involving multiple segments |
+| IV | Perimedullary = Pial | Direct fistula between anterior spinal artery &rarr; pial veins on cord surface |
+| V | Extradural | Epidural branch of vertebral artery &rarr; epidural venous plexus; no spinal congestion |
+
+
+## Cavernous malformations
 
 :::trivia
 
@@ -91,3 +106,4 @@ Classification of carvernous malformations (Zabramski)
 
 ## Further reading
 1. 
+2. [Vascular Pathologic Conditions in and around the Spinal Cord in Radiographics (2024)](https://doi.org/10.1148/rg.240055)
