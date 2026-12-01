@@ -1,5 +1,5 @@
 ---
-title: Immunocompromised
+title: Infections - Immunocompromised
 description: Infections in the immunocompromised (HIV, transplant recipients)
 ---
 
@@ -16,7 +16,7 @@ Infections in HIV
 | &lt; 100 | CMV, disseminated fungal and NTM |
 :::
 
-NTM includes *M. kansasii* (which looks similar to TB on imaging) and *M. avium* complex (which has distinctive radiology features).
+NTM includes _M. kansasii_ (which looks similar to TB on imaging) and _M. avium_ complex (which has distinctive radiology features).
 
 ### Imaging characteristics of some infections
 

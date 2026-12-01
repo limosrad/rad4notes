@@ -57,8 +57,8 @@ export default defineConfig({
                   items: [{ autogenerate: { directory: 'chest/imaging-modalities' } }]
                 },
                 {
-                  label: 'Infections',
-                  items: [{ autogenerate: { directory: 'chest/infections' } }]
+                  label: 'Parenchymal Disease',
+                  items: [{ autogenerate: { directory: 'chest/parenchymal' } }]
                 },
 
                 {

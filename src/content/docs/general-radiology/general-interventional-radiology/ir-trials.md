@@ -19,6 +19,10 @@ description: Important trials in interventional radiology
 | ARUBA<br>2014 | Unruptured brain AVMs with medical alone vs medical + surgical, stereotactic or IR management | Medical management alone produced fewer deaths or strokes over mean follow-up of nearly 3 years |
 | NASCET<br>1991 | Recent non-disabling stroke with 70-99% carotid artery stenosis managed with medical vs endartectomy | Endartectomy produced fewer strokes and deaths compared to medicam management alone |
 | SAMMPRIS<br>2011 | Recent non-disabling stroke with 70-99% intracranial arterial stenosis managed with medical vs Wingspan stent device | Aggressive medical management produced fewer strokes compared to intracranial stenting |
+| SAPPHIRE<br>2008 | Carotid artery stenting with embolic protection vs endartectomy | Non-inferior in symptomatic patients |
+| SPACE<br>2006/2008 | Carotid artery stenting vs endartectomy | Failed to prove non-inferiority of stenting at 30 days<br>No difference at 2 years |
+| CREST<br>2010/2016 | Carotid artery stenting with embolic protection vs endartectomy | No difference in outcomes at 10 years |
+| SPACE II<br>2016 | Aymptomatic patients with carotid artery stenosis<br>Carotid artery stenting vs medical treatment alone<br>Endartectomy vs medical treatment alone | Neither intervention was superior to medical treatment alone at risk of stroke or death within 30 days or ipsilateral stroke at 5 years |
 
 ## Arterial intervention
 
@@ -36,8 +40,9 @@ description: Important trials in interventional radiology
 | --- | --- | --- |
 | CAVENT<br>2012 | Iliofemoral DVT (< 21 days); anticoagulation alove vs catheter directed therapy (CDT) | Lower incidence of post-thrombotic syndrome in CDT group, with marginally higher bleeding risk |
 | ATTRACT<br>2017 | All proximal DVT; anticoagulation alone vs catheter directed therapy (CDT) | No difference in the development of post-thrombotic syndrome at 2 years, severity &darr; in CDT group |
-|  |  |  |
-|  |  |  |
+| PREPIC-1<br> | Proximal DVT assigned to anticoagulation alone or with IVC filter | No difference in survival at 8 years<br>- Filter group had &darr; pulmonary embolism but &uarr; DVT |
+| PREPIC-2 | Severe pulmonary embolism: anticoagulation alone or with IVC filter | No difference in PE, mortality, or DVT at 3 months |
+| PRESERVE<br>2023 | Prospective longitudinal study of patients undergoing IVC filter placement, with retrieval done in 44% | Successful filter removal in 99%, few thromboembolic events after filter removal, none in those who had filter placed only for prophylaxis |
 
 ## Non-vascular interventions
 
@@ -45,6 +50,8 @@ description: Important trials in interventional radiology
 | --- | --- | --- |
 | SOLSTICE<br>2020 | Single arm phase 2; cryoablation in pulmonary metastasis (&le; 6, &lt; 3.5 cm) | Percutaneous cryoablation is a safe and effective treatment for pulmonary metastases. |
 | COLLISION<br>2024 | Colorectal carcinoma liver metastasis; resection vs ablation | Ablation is non-inferior to resection for < 10, &le; 3 cm metastases |
+| PANTER<br>2011 | Minimally invasive drainage (step-up approach) vs upfront open necrosectomy in necrotising pancreatitis | Significant &darr; in morbidity and mortality with initial minimally invasive techniques |
+| POINTER<br>2021 | Early drainage (within 24 hours) vs delayed drainage (after walled off necrosis formation) | No signficant difference in complications with either approach, with more re-intervetions in early drainage group |
 
 
 ## Further reading
