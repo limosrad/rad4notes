@@ -52,6 +52,9 @@ description: Important trials in interventional radiology
 | COLLISION<br>2024 | Colorectal carcinoma liver metastasis; resection vs ablation | Ablation is non-inferior to resection for < 10, &le; 3 cm metastases |
 | PANTER<br>2011 | Minimally invasive drainage (step-up approach) vs upfront open necrosectomy in necrotising pancreatitis | Significant &darr; in morbidity and mortality with initial minimally invasive techniques |
 | POINTER<br>2021 | Early drainage (within 24 hours) vs delayed drainage (after walled off necrosis formation) | No signficant difference in complications with either approach, with more re-intervetions in early drainage group |
+| INVEST<br>2013 | Painful acute osteoporotic compression fractures: vertebroplasty vs sham procedure | No difference in immediate or 12-month function between two groups; small difference in pain at 1 year |
+| VAPOUR<br>2016 | Painful acute (&le; 6 week) fracture in inpatients and oupatients: vertebroplasty vs sham procedure | Significant reduction in pain in procedure group vs sham group, most marked in more acute patients |
+| VERTOS IV<br>2018 | Painful acute osteoporotic compression fractures: vertebroplasty vs sham procedure | No difference in immediate or 12-month pain score between two groups |
 
 
 ## Further reading

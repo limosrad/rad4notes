@@ -44,6 +44,23 @@ Baveno VII (2021)
 | Sepsis |hyperbilirubinaemia |
 | Severe HE |Overt hepatic encephalopathy |
 
+
+### Complications
+
+
+### Post-procedure
+
+-   Immediate US assessment of TIPS not recommended 
+    - air in stent-graft obscures visualization
+- Initial imaging can be considered at 5-10 days post TIPS
+    - Doppler signs
+        - Absent flow in TIPS
+        - Low peak shunt velocity (< 90 cm/s)
+        - High peak shunt velocity (≥ 200 cm/s)
+        - Low mean portal vein velocity (< 30 cm/s)
+        - Return of hepatopetal flow in intrahepatic portal veins 
+        - Significant change in shunt velocity
+
 ## Further reading
 
 1. 
