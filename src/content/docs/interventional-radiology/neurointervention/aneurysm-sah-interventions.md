@@ -19,13 +19,13 @@ description: Interventions in cerebral aneurysms and subarachnoid haemorrhage
 | Intervention | Pros | Cons |
 | --- | --- | --- |
 | **Endosaccular filling** |  |  |
-| - Simple coiling | Technically simple | Narrow neck required (< 4 mm) |
-| - Balloon-assisted coiling | Relatively technically simple | Narrow neck required (< 7 mm) |
+| - Simple coiling | Technically simple<br>Can be used in acute SAH | Narrow neck required (< 4 mm, dome:neck > 1.5) |
+| - Balloon-assisted coiling | Relatively technically simple<br>Can be used in acute SAH | Narrow neck required (< 7 mm) |
 | - Stent-assisted coiling | Can be used in wide neck | In stent thrombosis, requires dual antiplatelet therapy |
 | - Combined balloon and stent-assisted coiling | - as above | - as above |
 | **Flow diversion and vessel wall healing** |  |  |
 | - Stent graft (off-label) | Cost effective | Cannot be used in tortuous vessels<br>Can occlude  delicate tiny perforators |
-| - Flow diverter | Can be used in wide neck<br>Good patency rates | Requires dual antiplatelet therapy |
+| - Flow diverter | Can be used in wide neck<br>Good patency rates | Requires dual antiplatelet therapy<br>Cannot be used in acute SAH |
 | - Parent artery occlusion  | Last resort for giant aneurysms especially in posterior fossa | Requirement of good collateral supply |
 | **Combined/hybrid** |  |  |
 | - Intra-aneurysmal flow disruptors | Highly specific and targeted towards individual aneurysm | Limited availability<br>Precise sizing required |

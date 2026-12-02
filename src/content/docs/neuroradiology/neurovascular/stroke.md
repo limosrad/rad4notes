@@ -57,9 +57,12 @@ description: Stroke imaging
 | Pathology | TTP | CBF | CBV |
 | --- | --- | --- | --- |
 | None | = | = | = |
-| Stenosis or occlusion (well compensated) | ↑ | = | = |
+| Stenosis or occlusion (well compensated) | ↑ | = | =/&uarr; |
 | At risk (‘penumbra’) | **↑ (> 6 s)** | ↓↓ (>30%) | ↓ (> 60%) |
 | Irreversible / infarction | ↑↑ | **↓↓↓ (<30%)** | ↓↓ (<40%) |
+
+- Mismatch volume = volume with Tmax > 6 s &minus; volume of core (from CBF or DWI)
+- Mismatch ratio = $\frac{\text{volume with Tmax > 6 s}}{\text{core volume}}$
 
 ## MRI in stroke
 
@@ -71,6 +74,7 @@ description: Stroke imaging
     - May indicate extended window for IV thrombolysis
 - DWI/perfusion mismatch
     - Large DWI area with relatively small infarct core on PWI
+        - ADC &lt; 0.62 &times; 10<sup>-3</sup> mm<sup>2</sup>/s is infarct core
     - Indicates penumbra (salvageable ischaemic brain)
 
 ### Types of cerebral oedema
@@ -91,17 +95,36 @@ description: Stroke imaging
 | Subacute (4–14 days) | ↓↓ | ↑↑ | ↓ (may be ↑ secondary to T2 shine through) | = (pseudo-normalization) |
 | Chronic | A smaller area of ↓↓ intensity + encephalomalacia | ↑↑ | ↓ (may be ↑ secondary to T2 shine through) | ↑ |
 
-### ICA stenosis
 
-- NASCET criteria
+## Atherosclerosis
 
-| % stenosis | ICA PSV | Plaque % on US | ICA/CCA PSV | ICA EDA |
-| --- | --- | --- | --- | --- |
-| Normal | <180 | None | <2 | <40 |
-| <50 | <180 | <50 | <2 | <40 |
-| 50-70 | 180-230 | >50 | 2-4 | 40-100 |
-| >70 | >230 | >50 | >4 | >100 |
-| Occlusion | Undetectable | Variable | Variable | Variable |
+### Extracranial atherosclerotic disease
+
+- Gold standard: DSA
+    - Current recommendation:
+        - USG as initial screening
+        - CTA / MRA for symptomatic / abnormal Doppler
+        - T1 FS or MPRAGE for intraplaque haemorrhage 
+- Stenosis on CTA / MRA
+    - NASCET criteria
+        $$
+        1 − \frac{\text{minimum residual lumen}}{\text{normal ICA diameter distal to stenosis}}
+        $$
+
+- Doppler criteria for stenosis
+    - PSV is best predictor
+
+    | % stenosis | ICA PSV | Plaque % on US | ICA/CCA PSV | ICA EDA |
+    | --- | --- | --- | --- | --- |
+    | Normal | <180 | None | <2 | <40 |
+    | <50 | <180 | <50 | <2 | <40 |
+    | 50-70 | 180-230 | >50 | 2-4 | 40-100 |
+    | >70 | >230 | >50 | >4 | >100 |
+    | Occlusion | Undetectable | Variable | Variable | Variable |
+
+- Management
+    - &ge; 70%: asymptomatic or symptomatic: carotid artery stenting or endartectomy
+    - 50-69%: stenting or endartectomy if symptomatic
 
 ## Further reading
 1. 

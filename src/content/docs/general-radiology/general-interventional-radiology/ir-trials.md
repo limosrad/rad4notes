@@ -21,7 +21,8 @@ description: Important trials in interventional radiology
 | SAMMPRIS<br>2011 | Recent non-disabling stroke with 70-99% intracranial arterial stenosis managed with medical vs Wingspan stent device | Aggressive medical management produced fewer strokes compared to intracranial stenting |
 | SAPPHIRE<br>2008 | Carotid artery stenting with embolic protection vs endartectomy | Non-inferior in symptomatic patients |
 | SPACE<br>2006/2008 | Carotid artery stenting vs endartectomy | Failed to prove non-inferiority of stenting at 30 days<br>No difference at 2 years |
-| CREST<br>2010/2016 | Carotid artery stenting with embolic protection vs endartectomy | No difference in outcomes at 10 years |
+| CREST<br>2010/2016 | Carotid artery stenting with embolic protection vs endartectomy | CAS &uarr; periprocedural stroke; CEA &uarr; periprocedural MI<br>At 4 years, patients > 70 years fared better with surgery<br>No difference in outcomes at 10 years |
+| CREST II<br>2025 | Asymptomatic (> 6 month) high grade ICA (&ge; 70%) stenosis: stenting vs medical therapy alone and endartectomy vs medical therapy alone | Addition of stenting &darr; risk of a composite of perioperative stroke or death or ipsilateral stroke within 4 years than intensive medical management alone<br>No significant benefit with carotid endarterectomy |
 | SPACE II<br>2016 | Aymptomatic patients with carotid artery stenosis<br>Carotid artery stenting vs medical treatment alone<br>Endartectomy vs medical treatment alone | Neither intervention was superior to medical treatment alone at risk of stroke or death within 30 days or ipsilateral stroke at 5 years |
 
 ## Arterial intervention

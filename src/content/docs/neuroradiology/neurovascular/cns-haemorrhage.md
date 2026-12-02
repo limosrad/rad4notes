@@ -76,8 +76,8 @@ Classification of dAVFs
 
 | Pattern | Borden | Cognard |
 | --- | --- | --- |
-| Benign | I: Drains to dural sinus; no cortical venous reflux (CVR) | I: Drains to dural sinus without reflux; no CVR<br> IIa: Drains to dural sinus with reflux; no CVR |
-| Aggressive | II: Drains to dural sinus; CVR present<br> III: Direct drainage to cortical veins or to isolated dural sinus segment | IIb: Drains to dural sinus, no sinus reflux; CVR present<br> III: Direct drainage to cortical veins; no venous ectasia <br> IV: Direct drainage to cortical veins + venous ectasia <br> V: Spinal perimedullary venous drainage |
+| Benign | I: Drains to dural sinus;<br>- no cortical venous reflux (CVR) | I: Drains to dural sinus without reflux; no CVR<br> IIa: Drains to dural sinus with reflux; no CVR |
+| Aggressive | II: Drains to dural sinus;<br>- CVR present<br> III: Direct drainage to cortical veins<br>&nbsp; or to isolated dural sinus segment | IIb: Drains to dural sinus, no sinus reflux; CVR present<br>IIa+b: Drains to dural sinus, sinus reflux and CVR present<br>III: Direct drainage to cortical veins; no venous ectasia <br>IV: Direct drainage to cortical veins + venous ectasia <br> V: Spinal perimedullary venous drainage |
 
 :::
 
