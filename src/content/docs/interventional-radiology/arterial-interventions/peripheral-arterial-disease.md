@@ -9,12 +9,12 @@ description: Peripheral arterial disease - interventions
 
 - Rutherford's classification for acute limb ischaemia
 
-| Class | Classification | Description |
-| --- | --- | --- |
-| I | Viable | No sensory loss; no motor loss |
-| IIa | Marginally threatened | Pain, sensory loss, no weakness |
-| IIb | Immediately threatened | Pain, sensory loss, mild weakness |
-| III | Irreversible (non-viable) | Anaesthesia, paralysis, muscle rigor |
+| Category |	Prognosis |	Sensory loss |	Motor deficit |	Doppler (arterial / venous) |
+| --- | --- | --- | --- | --- |
+| I | Viable, not immediately threatened | None | None | Audible / audible |
+| IIa | Marginally threatened, salvageable if treated promptly | Minimal (toes) or none | None | Often inaudible / audible |
+| IIb | Immediately threatened, needs immediate revascularisation | Beyond toes, with rest pain | Mild to moderate | Inaudible / audible |
+| III | Irreversible, major tissue loss or amputation | Profound, anaesthetic | Profound paralysis (rigor) | Inaudible / inaudible |
 
 - Rutherford's classification for chronic limb ischaemia
 

@@ -3,6 +3,16 @@ title: Important Trials for IR
 description: Important trials in interventional radiology
 ---
 
+## Phases of trials for new drugs and devices
+
+| Phase |	Timing |	Population	| Main aim |
+| --- | --- | --- | --- |
+| I | Pre-marketing, first in humans | Small group, often healthy volunteers | Safety, dosing, pharmacokinetics |
+| II | Pre-marketing | Small to moderate group of patients | Preliminary efficacy and short-term safety |
+| III | Pre-marketing, before licensing | Large group of patients, usually randomised | Efficacy versus standard treatment or placebo |
+| IV | Post-marketing, after licensing | Large unselected real-world population | Detect uncommon and long-term adverse effects |
+
+
 ## Neurointervention
 
 | Trial name | Groups compared | Result |

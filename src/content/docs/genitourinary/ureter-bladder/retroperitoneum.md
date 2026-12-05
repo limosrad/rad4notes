@@ -5,18 +5,6 @@ description: Imaging of benign and malignant retroperitoneal pathologies
 
 ## Anatomy of the retroperitoneum
 
-## Benign retroperitoneal pathologies
-
-### Ureteric deviation
-
-:::differentials
-Cuases of medial and lateral deviation of the ureters
-| Medial deviation | Lateral deviation |
-| --- | --- |
-| Retroperitoneal fibrosis | Retroperitoneal lymphadenopathy |
-| Retrocaval ureter | Aortic aneurysm |
-| Pelvic lipomatosis | Psoas hypertrophy |
-:::
 
 ## Retroperitoneal fibrosis
 
