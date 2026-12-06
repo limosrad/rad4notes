@@ -9,8 +9,8 @@ description: RCC and transitional cell carcinoma
 
 | Syndrome | Associated RCC subtype |
 | --- | --- |
-| VHL | CLear cell RCC |
-| Birt-Hogg-Dube | oncocytomas to chromophobe RCC |
+| VHL | Clear cell RCC |
+| Birt-Hogg-Dube | Oncocytomas to chromophobe RCC |
 | TSC (also sporadic) | AML, rarely RCC |
 | Hereditary papillary RCC | Papillary RCC type 1 |
 | Reed (leiomyoma) | Papillary RCC type 2 (aggressive) / collecting duct / FH-deficient |
@@ -18,8 +18,10 @@ description: RCC and transitional cell carcinoma
 
 - Subtypes associated with specific patient populations:
 
-| *TFE3* rearranged<br> Xp11, *MiT* translocation | Paediatric RCCs |
-| Medullary | Sickle trait, SMARC1 deficient |
+| Subtype | Patient population |
+| --- | --- |
+| _TFE3_ rearranged<br> Xp11, _MiT_ translocation | Paediatric RCCs |
+| Medullary | Sickle trait, _SMARC1_ deficient |
 :::
 
 ### Imaging modalities for RCC
