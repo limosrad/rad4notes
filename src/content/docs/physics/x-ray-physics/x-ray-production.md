@@ -116,10 +116,10 @@ High melting point | Heavy tungsten nuclei interact with electrons to produce el
 
 | Factor | Principle | Effect |
 | --- | --- | --- |
-| Tube current | ↑ number of electrons hitting anode → ↑ x-ray photons | Increase in number of photons<br>No change in mean, maximum or characteristic energy |
-| Tube voltage | ↑ energy of photons hitting anode → ↑ x-ray photons and their energy | Increase in number of photons<br>Increase in mean and maximum photon energy<br>No change in characteristic energy |
-| Anode material | ↑ atomic number → ↑ electron interactions with anode atoms | Increase in number of photons<br>Increase in mean and characteristic energy<br>No change in maximum energy |
-| Filtration | ↑ filtration → ↓ low energy photons in spectrum | Decrease in number and maximum energy of photons<br>Increase in mean energy of photons<br>No change in characteristic energy |
+| Tube current | ↑ number of electrons hitting anode &rarr; ↑ x-ray photons | Increase in number of photons<br>No change in mean, maximum or characteristic energy |
+| Tube voltage | ↑ energy of photons hitting anode &rarr; ↑ x-ray photons and their energy | Increase in number of photons<br>Increase in mean and maximum photon energy<br>No change in characteristic energy |
+| Anode material | ↑ atomic number &rarr; ↑ electron interactions with anode atoms | Increase in number of photons<br>Increase in mean and characteristic energy<br>No change in maximum energy |
+| Filtration | ↑ filtration &rarr; ↓ low energy photons in spectrum | Decrease in number and maximum energy of photons<br>Increase in mean energy of photons<br>No change in characteristic energy |
 
 
 ## Further reading

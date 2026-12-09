@@ -41,16 +41,16 @@ description: Cystic breast lesions
 - May be benign (abscess, fat necrosis, seroma) however will need correlation with history
 
 ### Management
-- Simple cyst →  BI-RADS 2
+- Simple cyst &rarr;  BI-RADS 2
 - Complicated cyst:
-    - Multiple bilateral or with multiple simple cysts →  BI-RADS 2
+    - Multiple bilateral or with multiple simple cysts &rarr;  BI-RADS 2
     - Mobile internal echoes or fluid-debris levels &rarr;  BI-RADS 2
-    - Isolated uniform non-mobile low-level echoes →  BI-RADS 3
-    - Palpable, increased vascularity →  BI-RADS 4
+    - Isolated uniform non-mobile low-level echoes &rarr;  BI-RADS 3
+    - Palpable, increased vascularity &rarr;  BI-RADS 4
 - Clustered microcysts:
-    - Superficial and well visualised →  BI-RADS 2
-    - Deeper or smaller →  BI-RADS 3
-- Mixed solid cystic lesions →  BI-RADS 4
+    - Superficial and well visualised &rarr;  BI-RADS 2
+    - Deeper or smaller &rarr;  BI-RADS 3
+- Mixed solid cystic lesions &rarr;  BI-RADS 4
 
 ![Cystic breast lesions](/rad4notes/images/diagrams/cystic-breast-lesions.svg)
 
@@ -96,9 +96,9 @@ MRI: if no overt lesion found on USG and mammography, or if radiologic-pathologi
 
 - Solitary or multiple intraductal masses with or without ductal dilatation
     - Solid component: hypoechoic or with cystic component
-    Pedicle invaginating into duct if seen → vascularity on Doppler (characteristic sign)
-    - Duct: distended → appearance of a mixed solid cystic lesion
-- Complications: torsion or haemorrhage → echogenic debris within duct
+    Pedicle invaginating into duct if seen &rarr; vascularity on Doppler (characteristic sign)
+    - Duct: distended &rarr; appearance of a mixed solid cystic lesion
+- Complications: torsion or haemorrhage &rarr; echogenic debris within duct
 
 ### Mammography
 - Mass, asymmetry, focal asymmetry, calcifications (predictor for associated DCIS), solitary dilated duct
@@ -107,7 +107,7 @@ MRI: if no overt lesion found on USG and mammography, or if radiologic-pathologi
 ### MRI
 - Intraductal mass with T1 ↓ and T2 ↑ and enhancement with washout or plateau kinetics
 - Duct may be dilated with content giving it a T2 ↑ signal (T1 ↑ if haemorrhagic debris)
-- Segmental non-mass enhancement → s/o DCIS
+- Segmental non-mass enhancement &rarr; s/o DCIS
 - Ongoing studies: high ADC (e.g., > 0.86 × 10-3 mm2/s) may predict malignancy
 
 ### Management
@@ -119,7 +119,7 @@ MRI: if no overt lesion found on USG and mammography, or if radiologic-pathologi
     - Can be done under USG, stereotactic or MRI guidance
     - Small lesions (< 1.5 cm with 11G, < 3 cm with 8G) may be completely removed and, if benign on HPE, VABB alone may be therapeutic
     - ~ 15% cases have residual lesion after VABB
-- If malignant at HPE → duct exploration and excision of mass
+- If malignant at HPE &rarr; duct exploration and excision of mass
 
 ## Further reading
 

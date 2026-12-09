@@ -5,22 +5,22 @@ description: Diagnosis and interventions in aortic aneurysms
 
 ## Introduction
 - In general, dilatation > 2 SD and aneurysm > 50% diameter
-- Aortic root → dilated > 4 cm, aneurysm ≥ 4.5 cm
+- Aortic root &rarr; dilated > 4 cm, aneurysm ≥ 4.5 cm
 - Ascending thoracic aorta aneurysm > 5 cm
 - Descending thoracic aorta aneurysm > 4 cm
 - Abdominal aorta aneurysm (AAA) > 3 cm
 
 ### Aetiologies
 - Hypertension (~80 %)
-- Infective / inflammatory (e.g., mycotic aneurysms → usually saccular)
-- Atherosclerosis (less common, usually a PAU → saccular aneurysm)
+- Infective / inflammatory (e.g., mycotic aneurysms &rarr; usually saccular)
+- Atherosclerosis (less common, usually a PAU &rarr; saccular aneurysm)
 - Genetic causes: Marfan, vascular Ehlers Danlos syndrome, Loeys Dietz syndrome, Turner, ACTA2 related
 - Bicuspid aortic valves
 
 ### Clinical features:
 - Asymptomatic, detected incidentally
 - Non-specific abdominal pain
-- Rupture → high mortality
+- Rupture &rarr; high mortality
 
 ## Imaging modalities
 - Transthoracic echocardiography
@@ -35,7 +35,7 @@ description: Diagnosis and interventions in aortic aneurysms
 - Aortic diameters 
     - measured inner-to-inner 
         - wall thickening &rarr; measured outer-to-outer
-    - Aortic root diameter → sinus to sinus
+    - Aortic root diameter &rarr; sinus to sinus
 
 ### Assessment for endovascular treatment
 - TEVAR:
@@ -102,10 +102,10 @@ Aortic aneurysms may also be caused by infections and inflammation.
 | Type | Description | Management |
 | --- | --- | --- |
 | I | Loss of proximal or distal seal | Reintervention |
-| II | Refilling via aortic branches (IMA, lumbar arteries) | if expansion ≥ 10 mm or decreasing neck → reintervention ± embolisation |
+| II | Refilling via aortic branches (IMA, lumbar arteries) | if expansion ≥ 10 mm or decreasing neck &rarr; reintervention ± embolisation |
 | III | Graft defect or component malalignment | Reintervention |
 | IV | Porous graft (rare in modern grafts) | |
-| V | Endotension leak | if expansion ≥ 10 mm or decreasing neck → reintervention |
+| V | Endotension leak | if expansion ≥ 10 mm or decreasing neck &rarr; reintervention |
 :::
 
 ### Other complications

@@ -17,8 +17,8 @@ description: Cervical carcinoma and other rare tumours
 
 ## Cervical cancer treatment
 
-- I, IIA1 → radical surgery
-- IC, II-IV → chemoradiation
+- I, IIA1 &rarr; radical surgery
+- IC, II-IV &rarr; chemoradiation
 
 ## Further reading
 1. 

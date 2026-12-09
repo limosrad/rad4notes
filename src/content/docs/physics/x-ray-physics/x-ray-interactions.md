@@ -14,7 +14,7 @@ Possible interactions of x-rays with matter:
 
 ## Photoelectric effect
 
-- Photon + inner shell electron → complete absorption + ejected photoelectron + characteristic radiation or Auger electron emission
+- Photon + inner shell electron &rarr; complete absorption + ejected photoelectron + characteristic radiation or Auger electron emission
     - Since there is complete absorption of initial photon, photoelectric effect produces attenuation without scatter
 
 - Probability of photoelectric effect occurring is 
@@ -24,8 +24,8 @@ Possible interactions of x-rays with matter:
 
 ### Effect on diagnostic images
 
-- Bones have higher Z compared to soft tissue → greater absorption of x-rays
-- ↓ photoelectric effect at high kVps → ↓ x-ray absorption at high kVps → ↓ tissue contrast at high kVps
+- Bones have higher Z compared to soft tissue &rarr; greater absorption of x-rays
+- ↓ photoelectric effect at high kVps &rarr; ↓ x-ray absorption at high kVps &rarr; ↓ tissue contrast at high kVps
 
 ### K-edge effect
 
@@ -38,7 +38,7 @@ Possible interactions of x-rays with matter:
 
 ## Compton effect
 
-- Photon + outer shell electron → Lower energy photon + ejected electron
+- Photon + outer shell electron &rarr; Lower energy photon + ejected electron
 - The low energy photon will be emitted at an angle dependent on the initial photon energy.
 
 - The probability of Compton scatter at diagnostic energy range:
@@ -48,7 +48,7 @@ Possible interactions of x-rays with matter:
 
 ### Effect
 
-- ↑ Compton effect occurs at low kVps → ↑ noise at low kVps
+- ↑ Compton effect occurs at low kVps &rarr; ↑ noise at low kVps
 
 ## Comparative effects on image quality
 

@@ -76,10 +76,10 @@ AAST grading of renal trauma
 | V | MFK with bleed |  | Complete infarct with bleed, MRA/MRV injury |
 
 - Management:
-    - grades 1, 2 → conservative;
-    - grade 3 → follow up &plusmn;minimally invasive if required
-    - grade 4 → minimally invasive/surgery
-    - grade 5 → surgery.
+    - grades 1, 2 &rarr; conservative;
+    - grade 3 &rarr; follow up &plusmn;minimally invasive if required
+    - grade 4 &rarr; minimally invasive/surgery
+    - grade 5 &rarr; surgery.
 :::
 
 ## Further Reading

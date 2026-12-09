@@ -8,7 +8,7 @@ description: Benign pathology of cervix and vagina
 - Post-menopausal (RCOG guideline 34, 2025):
     - < 3 cm – no follow-up
     - &gt; 3 cm – measure CA-125 and calculate RMI
-        - ≥ 200: CT abdomen and pelvis → MDT
+        - ≥ 200: CT abdomen and pelvis &rarr; MDT
         - < 200: 
             - Asymptomatic, simple, unilateral, unilocular, 3-5 cm: repeat in 4-6 months
             - Any not present: consider surgery (bilateral salpingo-oophorectomy)
@@ -16,8 +16,8 @@ description: Benign pathology of cervix and vagina
 
 | Cyst type | Cyst size | Recommendation |
 | --- | --- | --- |
-| Simple cyst |	<30 mm | Physiological → no follow-up |
-| Simple cyst | 30–49 mm | Almost certainly benign → no follow-up |
+| Simple cyst |	<30 mm | Physiological &rarr; no follow-up |
+| Simple cyst | 30–49 mm | Almost certainly benign &rarr; no follow-up |
 | Simple cyst | 50–70 mm | USG follow-up at 1 year |
 | Simple cyst |	>70 mm	| Consider MRI + surgical assessment |
 

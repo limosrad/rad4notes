@@ -7,10 +7,10 @@ sidebar:
 
 ## Effects of radiation on tissues
 
-- Direct effects → ionisation of DNA, RNA and protein
+- Direct effects &rarr; ionisation of DNA, RNA and protein
     - Primary cause of damage from high linear energy transfer (LET) radiation (α- and neutron particles)
-- Indirect effects → free radical formation which causes cellular and DNA damage
-    - Most common is H2O → H2O2 production as water is most common molecule exposed to radiation
+- Indirect effects &rarr; free radical formation which causes cellular and DNA damage
+    - Most common is H2O &rarr; H2O2 production as water is most common molecule exposed to radiation
     - Primary cause of damage from low LET radiation (x-rays and γ-rays)
 
 ## Deterministic vs stochastic effects of radiation
@@ -21,7 +21,7 @@ sidebar:
 | Probability of injury is unrelated to dose | Severity is not related to dose of radiation |
 | Examples: skin erythema, fibrosis, haematopoetic tissue damage | Examples: radiation induced cancer, hereditary effects of radiation |
 | Effects happen when dose crosses a threshold, which has individual variability | No dose threshold below which risk is zero |
-| Do not follow LNT model, which described probability of occurrence without a threshold | Linear no threshold model: risk increases with any dose → theoretical basis of ALARA principle |
+| Do not follow LNT model, which described probability of occurrence without a threshold | Linear no threshold model: risk increases with any dose &rarr; theoretical basis of ALARA principle |
 | Unlikely to be seen in diagnostic imaging (rarely: in prolonged fluoroscopy) | Principle health risk from low-dose radiation (e.g., diagnostic radiation) |
 | Occur within days to years of exposure | May occur years after exposure |
 

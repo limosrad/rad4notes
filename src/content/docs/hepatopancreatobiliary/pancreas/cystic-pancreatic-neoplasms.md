@@ -27,7 +27,7 @@ description: Imaging and management of cystic pancreatic neoplasms
 Kyoto guidelines for branch duct IPMNs:
 - Surgery in high-risk: solid component >5mm, MPD ≥ 10mm, OJ
 - EUS: cysts with worrisome features \[≥3 cm, solid <5mm, MPD 5-9mm, growth rate ≥2.5 mm/y, wall thickening, nodes, new diabetes, pancreatitis, etc\]
-    - inconclusive → surveillance alternating MRI and EUS q 3-6 months
+    - inconclusive &rarr; surveillance alternating MRI and EUS q 3-6 months
     - < 3 cm: surveillance with EUS (2-3 cm) or MRI (6 months)
 :::
 

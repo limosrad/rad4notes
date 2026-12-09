@@ -8,7 +8,7 @@ description: Ischaemic heart disease imaging
 ### Definitions in ACS
 
 - Angina: obstructive CAD leading to chest pain and other symptoms on exertion
-- Acute obstruction (due to complete occlusion) → myocardial ischaemia → myocardial infarction
+- Acute obstruction (due to complete occlusion) &rarr; myocardial ischaemia &rarr; myocardial infarction
     - Types of ACS:
 
 | Type | Severe chest discomfort | Troponin elevation | ST elevation |
@@ -23,7 +23,7 @@ description: Ischaemic heart disease imaging
 | Anterior | V2-V4 | LAD diagonal branch |
 | Septal | V1, V2 | LAD septal branch |
 | Lateral | I, aVL, V5, V6 | LCX |
-| Inferior | II, III, aVF | RCA → posterior descending branch |
+| Inferior | II, III, aVF | RCA &rarr; posterior descending branch |
 | Posterior | V1-V4 (↓) | LCX or RCA posterior descending branch |
 :::
 

@@ -20,8 +20,8 @@ description: Pulmonary embolism - Interventions
 ### ESC 2019 guidelines
 
 ESC 2019 guidelines for management of acute PE:
-- High-risk (cardiac arrest, obstructive shock or persistent hypotension) → systemic thrombolysis or catheter-directed therapy or surgery
-- Intermediate and low risk → anticoagulation ± admission
+- High-risk (cardiac arrest, obstructive shock or persistent hypotension) &rarr; systemic thrombolysis or catheter-directed therapy or surgery
+- Intermediate and low risk &rarr; anticoagulation ± admission
 
 ## Interventions in acute pulmonary embolism
 

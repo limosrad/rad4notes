@@ -20,7 +20,7 @@ description: Diagnosis and interventions in acute aortic syndromes
 - Type 5 occurs usually due to blunt trauma, at the aortic isthmus – zone of transition between the relatively mobile (ascending and arch) and immobile (DTA) aorta.
 
 ## Pathology
-- Intimal tear → blood tracking into false lumen → propagation of tear → into aortic branches causing malperfusion
+- Intimal tear &rarr; blood tracking into false lumen &rarr; propagation of tear &rarr; into aortic branches causing malperfusion
     - Static compression – thrombosis of large false lumen of branch
     - Dynamic compression – ball valve effect of flap occluding lumen
 - Classic classifications
@@ -140,7 +140,7 @@ DISSECTION is the mnemonic for rapid reporting in an emergency.
 | Type | General management |
 | --- | --- |
 | A | Emergency surgical repair |
-| B | Complicated → emergency TEVAR if favourable anatomy, else open surgical repair<br>Uncomplicated with high-risk features → elective TEVAR if favourable anatomy, else medical management<br>Uncomplicated without high risk features → medical treatment (beta-blockers + anti-hypertensives) |
+| B | Complicated &rarr; emergency TEVAR if favourable anatomy, else open surgical repair<br>Uncomplicated with high-risk features &rarr; elective TEVAR if favourable anatomy, else medical management<br>Uncomplicated without high risk features &rarr; medical treatment (beta-blockers + anti-hypertensives) |
 
 ### Complicated and high-risk dissection
 

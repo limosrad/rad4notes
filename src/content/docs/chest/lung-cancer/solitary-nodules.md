@@ -47,34 +47,34 @@ Calcification that suggests
 :::trivia
 Solid nodules:
 
-- < 5 mm or < 80 cc → discharge
-- ≥ 5 mm and < 6 mm → CT at 1 year
-    - Stable on diameter → CT at 2 years
-    - Stable on volumetry → discharge
-    - VDT ≤ 400 → workup (biopsy)
-    - VDT 400-600 → biopsy / surveillance
-    - VDT > 600 → surveillance / discharge
-- ≥ 6 mm or ≥ 80 cc → CT at 3 months
-    - VDT ≤ 400 → workup
-    - VDT > 400 → surveillance
-- ≥ 8 mm or ≥ 300 cc → use Brock model for risk
-    - < 10% → surveillance
-    - ≥ 10% → PET/CT → Herder model
-        - < 10% → surveillance
-        - 10-70% → consider biopsy
-        - ≥70% → staging ± biopsy and treatment
+- < 5 mm or < 80 cc &rarr; discharge
+- ≥ 5 mm and < 6 mm &rarr; CT at 1 year
+    - Stable on diameter &rarr; CT at 2 years
+    - Stable on volumetry &rarr; discharge
+    - VDT ≤ 400 &rarr; workup (biopsy)
+    - VDT 400-600 &rarr; biopsy / surveillance
+    - VDT > 600 &rarr; surveillance / discharge
+- ≥ 6 mm or ≥ 80 cc &rarr; CT at 3 months
+    - VDT ≤ 400 &rarr; workup
+    - VDT > 400 &rarr; surveillance
+- ≥ 8 mm or ≥ 300 cc &rarr; use Brock model for risk
+    - < 10% &rarr; surveillance
+    - ≥ 10% &rarr; PET/CT &rarr; Herder model
+        - < 10% &rarr; surveillance
+        - 10-70% &rarr; consider biopsy
+        - ≥70% &rarr; staging ± biopsy and treatment
 :::
 
 :::trivia
 Part solid nodules:
 
-- < 5 mm or < 80 cc → discharge
-- ≥ 5 mm or ≥ 80 cc → CT at 3 months (if no prior imaging or imaging follow-up < 4 years)
-    - Resolved → discharge
-    - Stable → use Brock model for risk
-        - < 10% → surveillance (1, 2 and 4 years)
-        - ≥ 10% → patient preference (biopsy ± treatment or surveillance)
-    - Growth / altered morphology → biopsy ± treatment
+- < 5 mm or < 80 cc &rarr; discharge
+- ≥ 5 mm or ≥ 80 cc &rarr; CT at 3 months (if no prior imaging or imaging follow-up < 4 years)
+    - Resolved &rarr; discharge
+    - Stable &rarr; use Brock model for risk
+        - < 10% &rarr; surveillance (1, 2 and 4 years)
+        - ≥ 10% &rarr; patient preference (biopsy ± treatment or surveillance)
+    - Growth / altered morphology &rarr; biopsy ± treatment
 
 :::
 

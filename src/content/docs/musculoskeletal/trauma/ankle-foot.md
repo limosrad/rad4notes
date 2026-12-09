@@ -7,7 +7,7 @@ description: List of topics in musculoskeletal radiology
 
 | Name | Description |
 | --- | --- |
-| Pilon fracture | Axial loading → tibial plafond # |
+| Pilon fracture | Axial loading &rarr; tibial plafond # |
 | Tillaux | Salter Harris 3 (medial epiphysis of tibia) |
 | Triplane | Salter Harris 4<br>Epiphysis: vertical #<br>Physis: horizonal #<br>Metaphysis: oblique fx |
 | Cotton | Trimalleolar # |
@@ -15,5 +15,5 @@ description: List of topics in musculoskeletal radiology
 | Casanova | Bilateral calcaneal # |
 | Jones | Transverse # base of 5th metatarsal |
 | Dancer | Avulsion # of the 5th metatarsal base |
-| Lisfranc | Tear of Lisfranc ligament (medial cuneiform → 2nd metatarsal base)<br>Dissociation fo metatarsal from tarsals |
+| Lisfranc | Tear of Lisfranc ligament (medial cuneiform &rarr; 2nd metatarsal base)<br>Dissociation fo metatarsal from tarsals |
 | March | Fatigue # of 2nd metatarsal |

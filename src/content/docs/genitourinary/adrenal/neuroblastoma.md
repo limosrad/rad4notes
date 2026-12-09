@@ -112,9 +112,9 @@ description: Neuroblastoma imaging, diagnosis and management
 
 | Risk Group | Definition (typical Features) | Treatment Summary |
 | --- | --- | --- |
-| Low risk |- INRGSS L1 without MYCN amplification<br>- INRGSS L1 with MYCN amplification but completely resected<br>- INRGSS MS but asymptomatic, < 12 months, with favourable histology and DNA index > 1 without segmental chromosomal aberration | Observation ± surgery (if safe and complete) → surveillance |
-| Intermediate risk | Local-regional disease (typically INRG stage L2) with one or more IDRFs or<br>- Metastatic disease in infants with favorable biology (excluding high-risk features)<br>- No MYCN amplification | Chemotherapy ± surgery based on response → surveillance |
-| High risk | Metastatic disease (INRG stage M) in older children or<br>- Any stage with MYCN amplification <br>- Unfavorable histology &plusmn; adverse genomic features | Induction: chemotherapy with locoregional surgery<br>Consolidation: High dose chemotherapy with autologous stem cell rescue → RT<br>Post-consolidation: anti-GD2 immunotherapy |
+| Low risk |- INRGSS L1 without MYCN amplification<br>- INRGSS L1 with MYCN amplification but completely resected<br>- INRGSS MS but asymptomatic, < 12 months, with favourable histology and DNA index > 1 without segmental chromosomal aberration | Observation ± surgery (if safe and complete) &rarr; surveillance |
+| Intermediate risk | Local-regional disease (typically INRG stage L2) with one or more IDRFs or<br>- Metastatic disease in infants with favorable biology (excluding high-risk features)<br>- No MYCN amplification | Chemotherapy ± surgery based on response &rarr; surveillance |
+| High risk | Metastatic disease (INRG stage M) in older children or<br>- Any stage with MYCN amplification <br>- Unfavorable histology &plusmn; adverse genomic features | Induction: chemotherapy with locoregional surgery<br>Consolidation: High dose chemotherapy with autologous stem cell rescue &rarr; RT<br>Post-consolidation: anti-GD2 immunotherapy |
 
 ### Response assessment
 - by RECIST criteria (very good response category removed) 

@@ -58,8 +58,8 @@ description: Imaging in prostate cancer
 | --- | --- | --- |
 | 1 | PIRADS 1 – very low (Highly unlikely) | 1 |
 | 2 | PIRADS 2 – low (Unlikely) | 2 |
-| 3 → DCE negative | PIRADS 3 – intermediate (equivocal) | 3 → DWI score 4 |
-| 3 → DCE positive<br> 4 | PIRADS 4 (high) (Likely) | 3 → DWI score 5 <br>4 |
+| 3 &rarr; DCE negative | PIRADS 3 – intermediate (equivocal) | 3 &rarr; DWI score 4 |
+| 3 &rarr; DCE positive<br> 4 | PIRADS 4 (high) (Likely) | 3 &rarr; DWI score 5 <br>4 |
 | 5 | PIRADS 5 (very high) (Highly likely) | 5 |
 
 ## Differentials of prostate cancer on MRI
@@ -68,7 +68,7 @@ Summary of differentials
 
 |  | T2 | ADC | DCE |
 | --- | --- | --- | --- |
-| Carcinoma<br>- peripheral zone (70%)<br>- transitional zone(20%) | Homogenously dark<br>Ill defined<br>Tear-drop / fusiform | Dark | Early ↑ → washout |
+| Carcinoma<br>- peripheral zone (70%)<br>- transitional zone(20%) | Homogenously dark<br>Ill defined<br>Tear-drop / fusiform | Dark | Early ↑ &rarr; washout |
 | BPH | Dark ± heterogenous<br>Well defined<br>Round | Iso / mild dark | ± |
 | Haemorrhage | Dark (T1 ↑) | Mild dark | - |
 :::

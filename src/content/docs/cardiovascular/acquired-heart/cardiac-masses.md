@@ -85,10 +85,10 @@ Based on most common location of cardiac masses
 :::
 
 ## Management
-- Benign tumours → surgical excision if symptomatic; excellent prognosis with little or no recurrence in non-syndromic cases
+- Benign tumours &rarr; surgical excision if symptomatic; excellent prognosis with little or no recurrence in non-syndromic cases
 - Rhabdomyomas in TS usually regress in childhood
 - Paragangliomas require lifelong surveillance
-- Malignant tumours → surgical resection if amenable, else palliative chemotherapy; extremely poor prognosis
+- Malignant tumours &rarr; surgical resection if amenable, else palliative chemotherapy; extremely poor prognosis
 
 ## Further reading
 1. [Radiologic-Pathologic Correlation of Cardiac Tumors: Updated 2021 WHO Tumor Classification in Radiographics (2024)](https://doi.org/10.1148/rg.230126)

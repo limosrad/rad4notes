@@ -30,14 +30,14 @@ description: Pulmonary embolism - imaging approach, diagnosis, management
 
 :::trivia
 ESC 2019 guidelines for investigation of acute PE:
-- Pretest probability → low / intermediate → D-dimer → negative → ruled out
+- Pretest probability &rarr; low / intermediate &rarr; D-dimer &rarr; negative &rarr; ruled out
 - Low/intermediate pre-test probability + positive D-dimer OR High pre-test probability
-    - → CTPA (if non-pregnant)
-    - → DVT scan (if pregnant) → CXR (if DVT scan negative) → CTPA (if CXR normal)s
+    - &rarr; CTPA (if non-pregnant)
+    - &rarr; DVT scan (if pregnant) &rarr; CXR (if DVT scan negative) &rarr; CTPA (if CXR normal)s
 
 ESC 2019 guidelines for management of acute PE:
-- High-risk (cardiac arrest, obstructive shock or persistent hypotension) → systemic thrombolysis or catheter-directed therapy or surgery
-- Intermediate and low risk → anticoagulation ± admission
+- High-risk (cardiac arrest, obstructive shock or persistent hypotension) &rarr; systemic thrombolysis or catheter-directed therapy or surgery
+- Intermediate and low risk &rarr; anticoagulation ± admission
 
 :::
 
@@ -80,15 +80,15 @@ ESC 2019 guidelines for management of acute PE:
     - Central – involving MPA, RPA or LPA
     - Peripheral – segmental or distal PA
 - Mild vessel wall expansion may be present
-- Complete occlusion → no PA opacification beyond thrombus
-    - Incomplete occlusion → usually at bifurcations
+- Complete occlusion &rarr; no PA opacification beyond thrombus
+    - Incomplete occlusion &rarr; usually at bifurcations
 - Signs of RV dysfunction:
     - ↑ RV:LV ratio > 1.0: measured at site of maximum RV and LV diameter in axial images
     - Interventricular septal deviation
     - IVC reflux (not very specific)
 - Signs of lung infarction:
     - peripheral airspace opacities with ↓ enhancement compared to atelectatic lung
-    - “reverse halo sign”: central GGOs with peripheral well-defined consolidation → due to dual blood supply to lung
+    - “reverse halo sign”: central GGOs with peripheral well-defined consolidation &rarr; due to dual blood supply to lung
 - Thrombus burden scores:
     - Qanadli score, modified Miller scores
     - Class 3 recommendation by ACC/AHA/SIR 2026: no benefit

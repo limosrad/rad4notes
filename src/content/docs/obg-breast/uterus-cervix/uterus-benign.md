@@ -9,9 +9,9 @@ description: Congenital anomalies
 | --- | --- | --- |
 | Fusion anomaly | Fusion anomaly | Resorption failure |
 | Widely separate double uterus | Intercornual angle > 105<br>External indentation > 1 cm<br>Intercornual distance > 4 cm | Intercornual angle < 75<br>Internal indentation > 1 cm<br>Normal intercornual distance (2-4 cm) |
-| Double cervix, double upper vagina | Bicollis in 25% → indistinguishable from didelphys unless vaginal separation seen | Partial or complete septation depending on internal os |
+| Double cervix, double upper vagina | Bicollis in 25% &rarr; indistinguishable from didelphys unless vaginal separation seen | Partial or complete septation depending on internal os |
 | OHVIRA association |  |  |
-| Asymptomatic if unobstructed | Normal intervening myometrium → lower infertility | Septa is fibrous → high rate of infertility |
+| Asymptomatic if unobstructed | Normal intervening myometrium &rarr; lower infertility | Septa is fibrous &rarr; high rate of infertility |
 
 ## Benign cysts 
 

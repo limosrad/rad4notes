@@ -11,14 +11,14 @@ sidebar:
 
 - “Rotate-translate”
 - Pencil-thin x-ray beam
-- Tube and detector translate together → rotate together by 1°
+- Tube and detector translate together &rarr; rotate together by 1°
 - 5 min per slice
 
 ### Second generation CT
 
 - “Rotate-translate”
 - Fan beam over a 30° detector array
-- Tube and detector translate together → rotate together by 6°
+- Tube and detector translate together &rarr; rotate together by 6°
 - 30-90 s per slice
  
 ### Third generation

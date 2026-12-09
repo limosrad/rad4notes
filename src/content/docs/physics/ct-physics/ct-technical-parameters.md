@@ -23,7 +23,7 @@ Improves with:
     - Thick recons: ↓ spatial resolution, ↓ noise
 - Flying focal spot: 
     - varying the focal spot on z-axis during acquisition
-    - ↑ number of projections → increases spatial resolution
+    - ↑ number of projections &rarr; increases spatial resolution
 
 ### Contrast resolution
 Primarily depends on image noise and kVp. Improves with:
@@ -34,7 +34,7 @@ Primarily depends on image noise and kVp. Improves with:
     - Voxel size = FOV / matrix size
     - Smaller matrix and larger field of view
 - ↑ mAs:
-    - Greater photons reaching detector → ↑ SNR
+    - Greater photons reaching detector &rarr; ↑ SNR
     - However leads to ↑ dose
 - ↑ acquisition slice thickness:
     - ↓ noise
@@ -49,7 +49,7 @@ Primarily depends on image noise and kVp. Improves with:
     - Current gantry rotation times are of the order of 0.250 s with cardiac CTs acquired in 0.066 s.
 - Pitch:
     - Pitch = table movement / acquisition slice thickness
-    - ↑ pitch → faster scan at lower dose however ↓ SNR due to ↓ number of projections
+    - ↑ pitch &rarr; faster scan at lower dose however ↓ SNR due to ↓ number of projections
 
 
 ## Post-processing
@@ -89,8 +89,8 @@ Primarily depends on image noise and kVp. Improves with:
 - Principle:
     - voxels located on the edge of a structure are identified, usually by intensity thresholding
         - e.g., bronchus or colon wall, with intraluminal air (-1000 HU) as control
-        - Aggressive thresholding → actual protruding structures can be lost from view
-        - Lax thresholding → nontissue materials (eg, fluids) can be rendered as if they were tissue, which can obscure protruding structures
+        - Aggressive thresholding &rarr; actual protruding structures can be lost from view
+        - Lax thresholding &rarr; nontissue materials (eg, fluids) can be rendered as if they were tissue, which can obscure protruding structures
     - enhancement of edge surface is done with morphologic filtering or connectivity
     - Only edge surface is displayed in a 3-dimensional format
         - Remaining voxels invisible
@@ -101,7 +101,7 @@ Primarily depends on image noise and kVp. Improves with:
 - Disadvantage:
     - Actual (true) tissue colour can never be replicated
     - Poor patient preparation (e.g., colon not completely air-filled during the image acquisition period) can create artefacts
-    - collapsed regions or filled areas → automated software often fails
+    - collapsed regions or filled areas &rarr; automated software often fails
 
 
 ## Further reading

@@ -17,7 +17,7 @@ description: Differential diagnoses of adrenal lesions
 Adrenal lesions on adrenal protocol CT and MRI
 | Adenoma | Metastasis | Phaeochromocytoma |
 | --- | --- | --- |
-| Hypervascular (AW > 60%, RW > 40%)<br>Fat containing (60%) (NCCT < 10 HU, SII > 20%, ASR ≤ 0.7) | ↑ attenuation on NCCT<br>↓ venous phase attenuation → ↓ AW, RW<br>Usually, no fat | Can have fat and is usually hypervascular<br>Calcification, size > 3 cm and heterogeneity can differentiate from adenomas |
+| Hypervascular (AW > 60%, RW > 40%)<br>Fat containing (60%) (NCCT < 10 HU, SII > 20%, ASR ≤ 0.7) | ↑ attenuation on NCCT<br>↓ venous phase attenuation &rarr; ↓ AW, RW<br>Usually, no fat | Can have fat and is usually hypervascular<br>Calcification, size > 3 cm and heterogeneity can differentiate from adenomas |
 
 * AW = absolute washout, RW = relative washout, ASR = adrenal spleen ratio, SII = signal intensity index
 :::
