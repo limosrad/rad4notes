@@ -1,5 +1,5 @@
 ---
-title: Bony Spine - Benign
+title: Bony Spine - Non-neoplastic
 description: Infections and degenrative diseases of the spine
 ---
 
