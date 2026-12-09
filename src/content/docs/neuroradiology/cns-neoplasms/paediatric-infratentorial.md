@@ -41,9 +41,9 @@ sidebar:
 - Circumscribed astrocytic glioma
 - 5-15 years
 - Cerebellar parenchyma (60%), optic pathways (25%), brainstem (midbrain, medulla), supratentorial (adult)
-- Circumscribed, avidly enhancing, ↑ ADC, solid nodule with T2 hyperintense non-enhancing cyst. 
+- Circumscribed, avidly enhancing, &uarr; ADC, solid nodule with T2 hyperintense non-enhancing cyst. 
 - Rare: mixed solid-cystic, or completely solid, enhancing cyst wall
-- MRS: ↓Cr at 3 ppm
+- MRS: &darr;Cr at 3 ppm
 - WHO grade 1
 - GFAP+, S100+, MAPK, BRAF alterations 
 
@@ -56,8 +56,8 @@ sidebar:
 - Other: supratentorial intra-axial (30%), intramedullary spinal cord (10%)	
 
 ### Imaging features
-- Relatively circumscribed enhancing tumour with ↑ ADC with toothpaste like plastic growth pattern through foramina of Magendie and Lushka
-- PFA: encircle brainstem, Presence of ↓ADC may suggest anaplastic variant
+- Relatively circumscribed enhancing tumour with &uarr; ADC with toothpaste like plastic growth pattern through foramina of Magendie and Lushka
+- PFA: encircle brainstem, Presence of &darr;ADC may suggest anaplastic variant
 - MRS: mI peak at 3.5 ppm
 - WHO grade 2 and 3
     - PFA has poorer prognosis compared to PFB as difficult to completely resect
@@ -73,7 +73,7 @@ sidebar:
 ### Imaging characteristics
 
 - Common location: superior part of 4th ventricle
-- Heterogenous enhancing, infiltrative mass obliterating 4th ventricle, ↓↓ ADC, hydrocephalus, occasional peripheral cysts
+- Heterogenous enhancing, infiltrative mass obliterating 4th ventricle, &darr;&darr; ADC, hydrocephalus, occasional peripheral cysts
 - Leptomeningeal seeding in 25% (hence needs MRI spine)
 - MRS: taurine peak at 3.35 ppm
 - WHO grade 4
@@ -97,7 +97,7 @@ sidebar:
 
 ### Imaging features
 - Infratentorial and supratentorial
-- Heterogenous or poorly enhancing, ↓↓ADC, large infiltrative tumours with peripheral T2↑ cysts
+- Heterogenous or poorly enhancing, &darr;&darr;ADC, large infiltrative tumours with peripheral T2&uarr; cysts
 - Leptomeningeal seeding is common
 - WHO grade 4, poor prognosis 
 

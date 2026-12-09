@@ -49,7 +49,7 @@ description: Common and rare
     - Assess degree of brain injury
     - Define VGAM architecture to help plan embolization 
 - Ventriculomegaly
-    - ↓ CSF resorption due to venous hypertension 
+    - &darr; CSF resorption due to venous hypertension 
     - Chronic volume loss
         - Due to venous hypertension & arterial steal 
     - Obstruction from compression of tectum

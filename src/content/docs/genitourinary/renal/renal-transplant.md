@@ -12,8 +12,8 @@ description: Imaging of renal transplant donor and recipient
 | --- | --- | --- | --- |
 | < 1 week | ~10 days | Weeks-months | 2 weeks-6 months |
 | Complex collection | Clear collection | Complex collection | Simple ± septa |
-| CT: ↑ density | CT: contrast leak | CT: rim enhancement | CT: ↓ attenuation, no leak, ± septa |
-| MRI: T1 ↑ | Nuclear: tracer leak | USG: rim hyperaemia | Intervention: sclerotherapy |
+| CT: &uarr; density | CT: contrast leak | CT: rim enhancement | CT: &darr; attenuation, no leak, ± septa |
+| MRI: T1 &uarr; | Nuclear: tracer leak | USG: rim hyperaemia | Intervention: sclerotherapy |
 
 2.      Nephrology (biopsy – best, MAG3/DTPA – 2nd best)
 
@@ -21,9 +21,9 @@ description: Imaging of renal transplant donor and recipient
 | --- | --- | --- | --- | --- |
 | Mechanism | Immune mediated | Delayed ischemia | Nephrotoxicity | T-cell mediated |
 | Time | 1 week-months | < 1 week | Months | Months |
-| Perfusion = blood flow | ↓↓ | =/↓ | =/↓ | ↓↓ |
-| Uptake = filtration | ↓↓ | =/↓ | ↓↓ | ↓↓ |
-| Excretion = transit | ↓↓ | ↓↓ | ↓↓ | ↓↓ |
+| Perfusion = blood flow | &darr;&darr; | =/&darr; | =/&darr; | &darr;&darr; |
+| Uptake = filtration | &darr;&darr; | =/&darr; | &darr;&darr; | &darr;&darr; |
+| Excretion = transit | &darr;&darr; | &darr;&darr; | &darr;&darr; | &darr;&darr; |
 
 3.      Vascular
 

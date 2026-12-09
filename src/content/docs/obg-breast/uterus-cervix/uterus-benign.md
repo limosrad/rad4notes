@@ -27,12 +27,12 @@ description: Congenital anomalies
 
 | Type | Remark | T1 | T2 | T1 C+ |
 | --- | --- | --- | --- | --- |
-| Classic | Most common | ↓ | ↓ | +++ |
-| Cellular | Good UFE response | ↓ | ↑ | +++ |
-| Hyaline | Most common degeneration | ↓ | Heterogenous | --- |
-| Red | Pregnancy | Peripheral rim ↑ | Heterogenous | --- |
-| Myxoid | Rare | ↓ | ↑ | + |
-| Cystic | Rare | ↓ | ↑ | --- |
+| Classic | Most common | &darr; | &darr; | +++ |
+| Cellular | Good UFE response | &darr; | &uarr; | +++ |
+| Hyaline | Most common degeneration | &darr; | Heterogenous | --- |
+| Red | Pregnancy | Peripheral rim &uarr; | Heterogenous | --- |
+| Myxoid | Rare | &darr; | &uarr; | + |
+| Cystic | Rare | &darr; | &uarr; | --- |
 
 ## Further reading
 1. 

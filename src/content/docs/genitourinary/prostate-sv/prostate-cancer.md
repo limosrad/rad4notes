@@ -20,8 +20,8 @@ description: Imaging in prostate cancer
 **Indications for biopsy**
 - PIRADS 4/5 – targeted biopsy with perilesional sampling
 - PIRADS 3 – determine clinical suspicion (family risk, PSA density < 0.10 ng/mL/cc):
-    - ↓: omit biopsy, do PSA monitoring
-    - ↑: targeted biopsy with perilesional sampling
+    - &darr;: omit biopsy, do PSA monitoring
+    - &uarr;: targeted biopsy with perilesional sampling
 - PIRADS ≤ 2 – omit biopsy, do PSA monitoring (PSA density < 0.20ng/mL/cc and no family history)
 
 **Biopsy technique**
@@ -68,9 +68,9 @@ Summary of differentials
 
 |  | T2 | ADC | DCE |
 | --- | --- | --- | --- |
-| Carcinoma<br>- peripheral zone (70%)<br>- transitional zone(20%) | Homogenously dark<br>Ill defined<br>Tear-drop / fusiform | Dark | Early ↑ &rarr; washout |
+| Carcinoma<br>- peripheral zone (70%)<br>- transitional zone(20%) | Homogenously dark<br>Ill defined<br>Tear-drop / fusiform | Dark | Early &uarr; &rarr; washout |
 | BPH | Dark ± heterogenous<br>Well defined<br>Round | Iso / mild dark | ± |
-| Haemorrhage | Dark (T1 ↑) | Mild dark | - |
+| Haemorrhage | Dark (T1 &uarr;) | Mild dark | - |
 :::
 
 ## Staging of prostate cancer

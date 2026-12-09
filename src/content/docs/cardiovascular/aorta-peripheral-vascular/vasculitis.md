@@ -84,7 +84,7 @@ description: Imaging and interventions in vasculitis
 - Imaging findings of active disease
     - MRI: mural enhancement on post-contrast vessel wall imaging with intramural oedema on T2 weighted black blood sequences, DWI has promising role
     - CT: double ring sign (inner low attenuating wall surrounded by an outer high attenuating wall, may be visible in the venous phase)
-    - PET-CT: ↑ vessel wall SUV
+    - PET-CT: &uarr; vessel wall SUV
     - Clinically, raised ESR is suspicious for active disease
 
 **Differential diagnosis**

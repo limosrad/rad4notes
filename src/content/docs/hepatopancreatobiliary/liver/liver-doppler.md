@@ -15,11 +15,11 @@ description: Interpretation of liver doppler studies
     </thead>
     <tbody>
         <tr>
-            <td>↑RI</td>
-            <td>↓RI</td>
-            <td>↓ phasicity</td>
+            <td>&uarr;RI</td>
+            <td>&darr;RI</td>
+            <td>&darr; phasicity</td>
             <td>Pulsatile</td>
-            <td>↓ phasicity</td>
+            <td>&darr; phasicity</td>
             <td>Pulsatile</td>
         </tr>
         <tr>

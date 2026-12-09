@@ -146,7 +146,7 @@ DISSECTION is the mnemonic for rapid reporting in an emergency.
 
 | Complicated dissection | High-risk dissection |
 | --- | --- |
-| Aortic rupture<br>Organ malperfusion<br>Extension of dissection or progressive aortic enlargement on serial imaging<br>Refractory hypertension<br>Refractory pain > 12 hours | Aortic diameter > 40 mm<br>False lumen diameter > 22 mm<br>Entry tear > 10 mm<br>Entry tear at lesser curvature (↑ risk of type A conversion)<br>↑ aortic diameter > 5 mm<br>Haemorrhagic effusion<br>Evidence of malperfusion<br>Need for readmission<br>Reappearance of pain / symptoms |
+| Aortic rupture<br>Organ malperfusion<br>Extension of dissection or progressive aortic enlargement on serial imaging<br>Refractory hypertension<br>Refractory pain > 12 hours | Aortic diameter > 40 mm<br>False lumen diameter > 22 mm<br>Entry tear > 10 mm<br>Entry tear at lesser curvature (&uarr; risk of type A conversion)<br>&uarr; aortic diameter > 5 mm<br>Haemorrhagic effusion<br>Evidence of malperfusion<br>Need for readmission<br>Reappearance of pain / symptoms |
 
 ## Further reading
 1. [2024 ESC Guidelines for the management of peripheral arterial and aortic diseases](https://doi.org/10.1093/eurheartj/ehae179)

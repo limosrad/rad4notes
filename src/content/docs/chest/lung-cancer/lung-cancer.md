@@ -13,8 +13,8 @@ Lung carcinoma has 4 important pathologies. They are classified into small cell 
 :::trivia
 | Type | Associations |
 | --- | --- |
-| Adenocarcinoma | Most common type (and ↑ incidence)<br>Most common type in non-smokers |
-| Squamous cell carcinoma | 2nd most common (and ↓)<br>Strong association with smoking |
+| Adenocarcinoma | Most common type (and &uarr; incidence)<br>Most common type in non-smokers |
+| Squamous cell carcinoma | 2nd most common (and &darr;)<br>Strong association with smoking |
 | Large cell carcinoma | |
 | Small cell carcinoma | Strong association with smoking |
 :::
@@ -37,9 +37,9 @@ Lung carcinoma has 4 important pathologies. They are classified into small cell 
 
 | Biomarker | Targeted therapy | Remarks |
 | --- | --- | --- |
-| EGFR | + | ↑ brain mets | 
+| EGFR | + | &uarr; brain mets | 
 | KRAS | - | Most common mutation in NSCLC |
-| ALK | + | ↑ in never smokers and young<br>↑ CNS mets<br>Poor prognosis |
+| ALK | + | &uarr; in never smokers and young<br>&uarr; CNS mets<br>Poor prognosis |
 | BRAF | + | Also in melanoma |
 | PD1 | + | |
 

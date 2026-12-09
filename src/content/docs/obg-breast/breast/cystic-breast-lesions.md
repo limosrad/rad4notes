@@ -105,8 +105,8 @@ MRI: if no overt lesion found on USG and mammography, or if radiologic-pathologi
 - USG correlation is nearly always required
 
 ### MRI
-- Intraductal mass with T1 ↓ and T2 ↑ and enhancement with washout or plateau kinetics
-- Duct may be dilated with content giving it a T2 ↑ signal (T1 ↑ if haemorrhagic debris)
+- Intraductal mass with T1 &darr; and T2 &uarr; and enhancement with washout or plateau kinetics
+- Duct may be dilated with content giving it a T2 &uarr; signal (T1 &uarr; if haemorrhagic debris)
 - Segmental non-mass enhancement &rarr; s/o DCIS
 - Ongoing studies: high ADC (e.g., > 0.86 × 10-3 mm2/s) may predict malignancy
 

@@ -77,7 +77,7 @@ description: Thyroid and parathyroid
 
 - \*No FNA or follow up for TR-5 lesions < 0.5 cm as they are likely to be indolent.
 - Up to two most suspicious lesions should undergo FNAC
-- Lesions showing threshold growth (↑ by 20% and 2 mm in 2 dimensions or ↑ in volume by 50%) without meeting FNAC criteria &rarr; surveillance at 1 year.
+- Lesions showing threshold growth (&uarr; by 20% and 2 mm in 2 dimensions or &uarr; in volume by 50%) without meeting FNAC criteria &rarr; surveillance at 1 year.
 
 ## Parathyroid imaging
 

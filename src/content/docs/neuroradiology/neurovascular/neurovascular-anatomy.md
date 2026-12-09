@@ -43,11 +43,12 @@ sidebar:
 
 
 ### Basilar artery
-    - anterior inferior cerebellar artery (AICA)
-    - labyrinthine artery (variable &rarr; more commonly a branch of AICA)
-    - pontine arteries
-    - superior cerebellar artery (SCA)
-    - posterior cerebral artery (PCA)
+
+- anterior inferior cerebellar artery (AICA)
+- labyrinthine artery (variable &rarr; more commonly a branch of AICA)
+- pontine arteries
+- superior cerebellar artery (SCA)
+- posterior cerebral artery (PCA)
 
 
 

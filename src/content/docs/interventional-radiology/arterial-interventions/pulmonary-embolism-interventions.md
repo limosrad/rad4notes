@@ -10,7 +10,7 @@ description: Pulmonary embolism - Interventions
 - Triage of patients is done into:
     - A – subclinical (incidental and asymptomatic)
     - B – symptomatic with low clinical severity score (PESI ≤ 85, sPESI = 0)
-    - C – symptomatic with ↑ clinical severity score (PESI > 85, sPESI ≥1)
+    - C – symptomatic with &uarr; clinical severity score (PESI > 85, sPESI ≥1)
         - C1 – normal RV and biomarkers
         - C2 – abnormal RV or biomarkers
         - C3 – abnormal RV and abnormal biomarkers
@@ -36,7 +36,7 @@ ESC 2019 guidelines for management of acute PE:
 
 ### Catheter directed therapies
 
-- Although costlier, catheter directed interventions (especially mechanical thrombectomy) provide rapid ↓ RV pressures compared to systemic thrombolysis, without ↑ bleeding risk
+- Although costlier, catheter directed interventions (especially mechanical thrombectomy) provide rapid &darr; RV pressures compared to systemic thrombolysis, without &uarr; bleeding risk
 - Two types of catheter-directed interventions are available:
     - Catheter directed thrombolysis (CDL):
         - Thrombolytic administered after crossing occluded pulmonary artery branch
@@ -59,7 +59,7 @@ ESC 2019 guidelines for management of acute PE:
 
 - IVC filter placement is indicated in those patients where anticoagulation cannot be given (class 1 recommendation).
 - Retrievable IVC filters are preferred, as they can be immediately removed when patient becomes eligible for anticoagulation (class 1 recommendation)
-    - ↓ long-term adverse risk with IVC filters 
+    - &darr; long-term adverse risk with IVC filters 
 
 ## Further reading
 

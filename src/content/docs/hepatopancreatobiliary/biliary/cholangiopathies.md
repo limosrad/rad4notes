@@ -16,7 +16,7 @@ description: Benign and malignant lesions of the biliary tree
 | IHBRD | Mild | Minimal |
 | Number of lesions | Few | Many (beading) |
 | Liver parenchyma | Normal | Cirrhosis |
-| ↑ IgG4 | 80-90% | 10% |
+| &uarr; IgG4 | 80-90% | 10% |
 | Rx | Steroids | UDCA, transplant |
 | Associations | Type 1 AIP, RPF | UC |
 :::

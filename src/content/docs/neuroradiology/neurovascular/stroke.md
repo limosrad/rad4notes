@@ -57,9 +57,9 @@ description: Stroke imaging
 | Pathology | TTP | CBF | CBV |
 | --- | --- | --- | --- |
 | None | = | = | = |
-| Stenosis or occlusion (well compensated) | ↑ | = | =/&uarr; |
-| At risk (‘penumbra’) | **↑ (> 6 s)** | ↓↓ (>30%) | ↓ (> 60%) |
-| Irreversible / infarction | ↑↑ | **↓↓↓ (<30%)** | ↓↓ (<40%) |
+| Stenosis or occlusion (well compensated) | &uarr; | = | =/&uarr; |
+| At risk (‘penumbra’) | **&uarr; (> 6 s)** | &darr;&darr; (>30%) | &darr; (> 60%) |
+| Irreversible / infarction | &uarr;&uarr; | **&darr;&darr;&darr; (<30%)** | &darr;&darr; (<40%) |
 
 - Mismatch volume = volume with Tmax > 6 s &minus; volume of core (from CBF or DWI)
 - Mismatch ratio = $\frac{\text{volume with Tmax > 6 s}}{\text{core volume}}$
@@ -90,10 +90,10 @@ description: Stroke imaging
 
 |  | T1WI | T2WI | DWI | ADC |
 | --- | --- | --- | --- | --- |
-| Hyperacute (0–6 h) | = | = | ↑ | ↓ |
-| Acute (6 h to 4 days) | ↓ (+ oedema mass effect) | ↑ (+ oedema mass effect) | ↑↑ | ↓↓ |
-| Subacute (4–14 days) | ↓↓ | ↑↑ | ↓ (may be ↑ secondary to T2 shine through) | = (pseudo-normalization) |
-| Chronic | A smaller area of ↓↓ intensity + encephalomalacia | ↑↑ | ↓ (may be ↑ secondary to T2 shine through) | ↑ |
+| Hyperacute (0–6 h) | = | = | &uarr; | &darr; |
+| Acute (6 h to 4 days) | &darr; (+ oedema mass effect) | &uarr; (+ oedema mass effect) | &uarr;&uarr; | &darr;&darr; |
+| Subacute (4–14 days) | &darr;&darr; | &uarr;&uarr; | &darr; (may be &uarr; secondary to T2 shine through) | = (pseudo-normalization) |
+| Chronic | A smaller area of &darr;&darr; intensity + encephalomalacia | &uarr;&uarr; | &darr; (may be &uarr; secondary to T2 shine through) | &uarr; |
 
 
 ## Atherosclerosis

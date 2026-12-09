@@ -80,7 +80,7 @@ WHO 2017 classification of pancreatic neuroendocrine neoplasms (panNENs):
             - &uarr; SUVs &rarr; &uarr; Ki-67 index
         - Dual imaging may help to predict disease progression and prognosis
             - Dual-tracer PET/CT can be helpful to assess the tumour metabolic phenotype and
-            - help to differentiate grade 3 panNETs (↑ uptake with 68GaDOTATATE), from grade 3 panNECs, (↑ 18F-FDG PET/CT uptake).
+            - help to differentiate grade 3 panNETs (&uarr; uptake with 68GaDOTATATE), from grade 3 panNECs, (&uarr; 18F-FDG PET/CT uptake).
 
 ### Differentials
 :::differentials

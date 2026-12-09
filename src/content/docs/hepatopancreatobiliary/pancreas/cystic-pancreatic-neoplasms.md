@@ -19,7 +19,7 @@ description: Imaging and management of cystic pancreatic neoplasms
 | Calcification | 30-40% in central scar | 25%: wall or septal | 30%: peripheral and punctate | &plusmn; | &plusmn; due to mucin |
 | MPD communication | No | No | No | No | Yes |
 | Molecular analysis | VHL+ | KRAS, RNF3 +, GNAS - | CTNNB1+ | MEN1, DAXX, ATRX + | KRAS, GNAS, RNF43+ |
-| Fluid analysis | ↑ VEGF, ↓ amylase, ↓ CEA | Mucinous, ↑ CEA, amylase variable | ↓ CEA, ↓ amylase | ↓ CEA, ↓ amylase | Mucinous, ↑ CEA, ↑ amylase |
+| Fluid analysis | &uarr; VEGF, &darr; amylase, &darr; CEA | Mucinous, &uarr; CEA, amylase variable | &darr; CEA, &darr; amylase | &darr; CEA, &darr; amylase | Mucinous, &uarr; CEA, &uarr; amylase |
 | Management | No follow up if asymptomatic, Sx if space occupying symptoms | Always resected (Kyoto 2024) | Always resected (~ 15% malignant) | Functional: resect<br>Non-functional: observe if <1-2 cm, resect if > 2 cm (NCCN) | BD: According to Kyoto 2024 guidelines<br>MD: always resected |
 :::
 

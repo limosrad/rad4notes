@@ -15,7 +15,7 @@ description: TACE and TARE
     - Thrombosis
     - TIPS in situ
     - Arterioportal shunting
--  cTACE has likely lower rate of bile duct injury but ↑ postembolization syndrome
+-  cTACE has likely lower rate of bile duct injury but &uarr; postembolization syndrome
 
 ### Procedure details
 
@@ -28,7 +28,7 @@ description: TACE and TARE
 ## TARE = SIRT
 
 - Is cTACE superior to radioembolization?
-    - No proven survival benefit of one over other, although radioembolization has shown ↑ time to progression
+    - No proven survival benefit of one over other, although radioembolization has shown &uarr; time to progression
     - Given evolution of radioembolization data showing significant benefit of personalized dosimetry and dose thresholds, data are likely to evolve
 
 | Property | Resin microspheres | Glass microsphere |

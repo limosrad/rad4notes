@@ -14,7 +14,7 @@ description: Neuroblastoma imaging, diagnosis and management
 - Origin from primitive sympathetic ganglion cells (neural crest cells)
 - Site: adrenal (46%), extra adrenal suprarenal (18%), posterior mediastinum (14%), rarely in neck, pelvis and other locations
     - Metastasis to: lymph nodes, bone marrow and cortex, liver
-- Serum markers: ↑ vanillylmandelic acid (VMA) and homovanillic acid (HVA) (75%)
+- Serum markers: &uarr; vanillylmandelic acid (VMA) and homovanillic acid (HVA) (75%)
 - Mandatory tissue sampling with bilateral bone marrow aspirates and trephine biopsies
     - Except: &lt; 6 months of age with L1 adrenal tumours &le; 3.1 cm in diameter if solid or &le; 5 cm if at least 25% cystic component 
 - HPE: Small round blue cell tumour with Homer-Wright rosettes
@@ -69,7 +69,7 @@ description: Neuroblastoma imaging, diagnosis and management
     - Vascular relations can be contact, encasement, or flattening
         - Contact: < 50% circumferential contact
         - Encasement: > 50% circumferential contact – IDRF 
-        - Flattening: ↓ diameter with partially visible lumen
+        - Flattening: &darr; diameter with partially visible lumen
     - Solid organ relation is described as “infiltration”: if there is no well-defined fat layer between organ and tumour
     - Lymph nodes: regional or non-regional
 - WB-MRI: role in detecting bone metastasis, sensitivity comparable to Tc-MDP scan, specificity lower as cannot distinguish disease activity

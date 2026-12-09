@@ -21,7 +21,7 @@ Enhancing lesion in HIV-AIDS:
 | Haemorrhage | - | + (especially after treatment) |
 | <sup>201</sup>Tl SPECT | Positive | Negative |
 | MRI perfusion (rCBV) | &uarr; | &darr; |
-| MR spectroscopy | ↑ choline, ↓ NAA | ↑ lactate |
+| MR spectroscopy | &uarr; choline, &darr; NAA | &uarr; lactate |
 | Steroid treatment | Sensitive | Not sensitive |
 
 ## Further reading

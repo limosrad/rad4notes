@@ -25,7 +25,7 @@ Possible interactions of x-rays with matter:
 ### Effect on diagnostic images
 
 - Bones have higher Z compared to soft tissue &rarr; greater absorption of x-rays
-- ↓ photoelectric effect at high kVps &rarr; ↓ x-ray absorption at high kVps &rarr; ↓ tissue contrast at high kVps
+- &darr; photoelectric effect at high kVps &rarr; &darr; x-ray absorption at high kVps &rarr; &darr; tissue contrast at high kVps
 
 ### K-edge effect
 
@@ -48,7 +48,7 @@ Possible interactions of x-rays with matter:
 
 ### Effect
 
-- ↑ Compton effect occurs at low kVps &rarr; ↑ noise at low kVps
+- &uarr; Compton effect occurs at low kVps &rarr; &uarr; noise at low kVps
 
 ## Comparative effects on image quality
 
@@ -57,6 +57,6 @@ Possible interactions of x-rays with matter:
 
 ### Choice of kVp in different imaging modalities
 
-- Mammography at 25-34 kVp as soft tissue (↓Z) has maximum photoelectric effect at low kVps
+- Mammography at 25-34 kVp as soft tissue (&darr;Z) has maximum photoelectric effect at low kVps
 - Radiography at 60-80 kVp as bone shows relatively good photoelectric effect at slightly higher kVs too
 - Chest x-ray at 125 kVp to decrease photoelectric attenuation by ribs at higher kVp

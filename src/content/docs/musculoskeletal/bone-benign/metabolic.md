@@ -40,7 +40,7 @@ description: List of topics in musculoskeletal radiology
 | Biochemical defect | Cystathionine synthetase | Fibrillin-3 protein |
 | Osteoporosis | + | - |
 | Spine | Biconcave vertebra | Scoliosis |
-| Lens dislocation | ↓ | ↑ |
+| Lens dislocation | &darr; | &uarr; |
 | Arachnodactyly | 33% | 100% |
 :::
 

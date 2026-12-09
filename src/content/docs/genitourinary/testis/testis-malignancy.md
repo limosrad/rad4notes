@@ -10,11 +10,11 @@ description: Testicular cancer
 :::differentials
 |  | Seminoma | NSGCTs | Teratoma |
 | --- | --- | --- | --- |
-| AFP | Normal | ↑↑ (Yolk sac, embryonal) | Normal in pure teratomas* |
-| b-HCG | 20% | ↑↑(Choriocarcinoma, embryonal) | Normal |
+| AFP | Normal | &uarr;&uarr; (Yolk sac, embryonal) | Normal in pure teratomas* |
+| b-HCG | 20% | &uarr;&uarr;(Choriocarcinoma, embryonal) | Normal |
 | Adjuvant choice | Radiosensitive |  | Chemosensitive |
 
-\*AFP ↑ in mucinous or hepatoid differentiated teratomas
+\*AFP &uarr; in mucinous or hepatoid differentiated teratomas
 
 :::
 
@@ -22,5 +22,5 @@ description: Testicular cancer
 
 - Bilateral testicular ultrasound – suspected
 - Perform contrast CT CAP (MRI if contrast allergy) – in diagnosed TC
-- Brain MRI – multiple lung metastases, ↑ β-HCG values, poor-prognosis risk group.
+- Brain MRI – multiple lung metastases, &uarr; β-HCG values, poor-prognosis risk group.
 - No PET or bone scan for staging.

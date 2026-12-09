@@ -10,7 +10,7 @@ sidebar:
 ### Spatial resolution
 
 Improves with:
-- ↓ Voxel size:
+- &darr; Voxel size:
     - Voxel size = FOV / matrix size
     - Larger matrix and smaller field of view improves in-plane resolution
 - Use of sharp image reconstruction kernels:
@@ -19,27 +19,27 @@ Improves with:
     - Depends on minimum detector thickness
 - Reconstruction thickness;
     - Raw data can be used to reconstruct images of desired thickness in MDCT scanners
-    - Thin recons: ↑ spatial resolution, ↑ noise
-    - Thick recons: ↓ spatial resolution, ↓ noise
+    - Thin recons: &uarr; spatial resolution, &uarr; noise
+    - Thick recons: &darr; spatial resolution, &darr; noise
 - Flying focal spot: 
     - varying the focal spot on z-axis during acquisition
-    - ↑ number of projections &rarr; increases spatial resolution
+    - &uarr; number of projections &rarr; increases spatial resolution
 
 ### Contrast resolution
 Primarily depends on image noise and kVp. Improves with:
-- ↓ kVp: 
-    - higher contrast resolution due to ↑ photoelectric effect
-    - however, ↑ noise as ↓ SNR due to lower number of photons reaching detector
-- ↑ voxel size
+- &darr; kVp: 
+    - higher contrast resolution due to &uarr; photoelectric effect
+    - however, &uarr; noise as &darr; SNR due to lower number of photons reaching detector
+- &uarr; voxel size
     - Voxel size = FOV / matrix size
     - Smaller matrix and larger field of view
-- ↑ mAs:
-    - Greater photons reaching detector &rarr; ↑ SNR
-    - However leads to ↑ dose
-- ↑ acquisition slice thickness:
-    - ↓ noise
-- ↑ reconstruction slice thickness:
-    - ↓ noise
+- &uarr; mAs:
+    - Greater photons reaching detector &rarr; &uarr; SNR
+    - However leads to &uarr; dose
+- &uarr; acquisition slice thickness:
+    - &darr; noise
+- &uarr; reconstruction slice thickness:
+    - &darr; noise
 - Use of soft tissue reconstruction kernels:
     - Soft tissue kernels have lower noise than bone and lung kernels
 
@@ -49,7 +49,7 @@ Primarily depends on image noise and kVp. Improves with:
     - Current gantry rotation times are of the order of 0.250 s with cardiac CTs acquired in 0.066 s.
 - Pitch:
     - Pitch = table movement / acquisition slice thickness
-    - ↑ pitch &rarr; faster scan at lower dose however ↓ SNR due to ↓ number of projections
+    - &uarr; pitch &rarr; faster scan at lower dose however &darr; SNR due to &darr; number of projections
 
 
 ## Post-processing

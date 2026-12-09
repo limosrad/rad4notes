@@ -47,7 +47,7 @@ Many different protocols are used for different purposes.
     - The mean HU should be above 250 HU.
 - DECT:
     - CT lung perfusion based on low- and high-kV images can provide information about perfusion deficits
-    - Low kV images: ↑ contrast resolution aiding detection of filling defects
+    - Low kV images: &uarr; contrast resolution aiding detection of filling defects
 - Optimal viewing window is a wide angiopgraphy window (e.g., W = 600, C = 100).
 
 ### Pitfalls

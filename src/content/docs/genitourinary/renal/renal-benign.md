@@ -10,7 +10,7 @@ description: Renal calculi, infections and other causes of injury
 | --- | --- |
 | Nephrographic phase delayed | Nephrographic phase on time |
 | Poor renal enhancement | Prolonged renal enhancement |
-| ↓GFR due to obstructed collecting system or extrinsic compression | Hypotension / shockAcute tubular necrosis |
+| &darr;GFR due to obstructed collecting system or extrinsic compression | Hypotension / shockAcute tubular necrosis |
 | Usually unilateral | Bilateral |
 :::
 
@@ -47,7 +47,7 @@ Renal calculi
 | ADPKD | Enlarged kidneys | Liver, seminal vesicle cysts, berry aneurysms |
 | --- | --- | --- |
 | VHL | RCCs | Pancreatic cysts, NETs<br>Haemangioblastomas |
-| Uremic | Small kidneys, regress after transplant | ↑ RCC risk |
+| Uremic | Small kidneys, regress after transplant | &uarr; RCC risk |
 | Lithium | 2-5 mm microcysts | Past history of bipolar |
 
 ### Bosniak classification for renal cysts

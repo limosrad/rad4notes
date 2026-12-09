@@ -151,7 +151,7 @@ Findings that indicate disease activity:
 | Comb’s sign | -- | ++ |
 | Fibrofatty proliferation | -- | ++ |
 | Mesenteric nodes | Necrotic | Reactive |
-| Ascites | ↑HU, peritoneal thickening | Rare |
+| Ascites | &uarr;HU, peritoneal thickening | Rare |
 | Solid organ granulomas | ++ | -- |
 | Visceral : subcutaneous fat | ≤ 0.63 | > 0.63 |
 | Colonoscopic ulcers | Transverse | Longitudinal |

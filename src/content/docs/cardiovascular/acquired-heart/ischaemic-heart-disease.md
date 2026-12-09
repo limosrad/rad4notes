@@ -24,7 +24,7 @@ description: Ischaemic heart disease imaging
 | Septal | V1, V2 | LAD septal branch |
 | Lateral | I, aVL, V5, V6 | LCX |
 | Inferior | II, III, aVF | RCA &rarr; posterior descending branch |
-| Posterior | V1-V4 (↓) | LCX or RCA posterior descending branch |
+| Posterior | V1-V4 (&darr;) | LCX or RCA posterior descending branch |
 :::
 
 ### Role of imaging in acute coronary syndromes

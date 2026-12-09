@@ -19,7 +19,7 @@ description: Pulmonary embolism - imaging approach, diagnosis, management
 - Triage of patients is done into:
     - A – subclinical (incidental and asymptomatic)
     - B – symptomatic with low clinical severity score (PESI ≤ 85, sPESI = 0)
-    - C – symptomatic with ↑ clinical severity score (PESI > 85, sPESI ≥1)
+    - C – symptomatic with &uarr; clinical severity score (PESI > 85, sPESI ≥1)
         - C1 – normal RV and biomarkers
         - C2 – abnormal RV or biomarkers
         - C3 – abnormal RV and abnormal biomarkers
@@ -83,11 +83,11 @@ ESC 2019 guidelines for management of acute PE:
 - Complete occlusion &rarr; no PA opacification beyond thrombus
     - Incomplete occlusion &rarr; usually at bifurcations
 - Signs of RV dysfunction:
-    - ↑ RV:LV ratio > 1.0: measured at site of maximum RV and LV diameter in axial images
+    - &uarr; RV:LV ratio > 1.0: measured at site of maximum RV and LV diameter in axial images
     - Interventricular septal deviation
     - IVC reflux (not very specific)
 - Signs of lung infarction:
-    - peripheral airspace opacities with ↓ enhancement compared to atelectatic lung
+    - peripheral airspace opacities with &darr; enhancement compared to atelectatic lung
     - “reverse halo sign”: central GGOs with peripheral well-defined consolidation &rarr; due to dual blood supply to lung
 - Thrombus burden scores:
     - Qanadli score, modified Miller scores

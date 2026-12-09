@@ -91,7 +91,7 @@ High melting point | Heavy tungsten nuclei interact with electrons to produce el
 ## Anode heel effect
 
 - decrease in intensity of beam that has to pass through the anode
-    - ↓ intensity of beam at anode-end compared to cathode-end of tube
+    - &darr; intensity of beam at anode-end compared to cathode-end of tube
 - More prominent with:
     - Shorter anode angle
         - Greater part of beam passes through the anode
@@ -116,10 +116,10 @@ High melting point | Heavy tungsten nuclei interact with electrons to produce el
 
 | Factor | Principle | Effect |
 | --- | --- | --- |
-| Tube current | ↑ number of electrons hitting anode &rarr; ↑ x-ray photons | Increase in number of photons<br>No change in mean, maximum or characteristic energy |
-| Tube voltage | ↑ energy of photons hitting anode &rarr; ↑ x-ray photons and their energy | Increase in number of photons<br>Increase in mean and maximum photon energy<br>No change in characteristic energy |
-| Anode material | ↑ atomic number &rarr; ↑ electron interactions with anode atoms | Increase in number of photons<br>Increase in mean and characteristic energy<br>No change in maximum energy |
-| Filtration | ↑ filtration &rarr; ↓ low energy photons in spectrum | Decrease in number and maximum energy of photons<br>Increase in mean energy of photons<br>No change in characteristic energy |
+| Tube current | &uarr; number of electrons hitting anode &rarr; &uarr; x-ray photons | Increase in number of photons<br>No change in mean, maximum or characteristic energy |
+| Tube voltage | &uarr; energy of photons hitting anode &rarr; &uarr; x-ray photons and their energy | Increase in number of photons<br>Increase in mean and maximum photon energy<br>No change in characteristic energy |
+| Anode material | &uarr; atomic number &rarr; &uarr; electron interactions with anode atoms | Increase in number of photons<br>Increase in mean and characteristic energy<br>No change in maximum energy |
+| Filtration | &uarr; filtration &rarr; &darr; low energy photons in spectrum | Decrease in number and maximum energy of photons<br>Increase in mean energy of photons<br>No change in characteristic energy |
 
 
 ## Further reading

@@ -20,7 +20,7 @@ Epidermoid vs dermoid vs arachnoid:
 
 \*Can also be within the midline (e.g. chiasmatic and quadrigeminal plate cisterns)
 
-†DWI allows differentiation of an epidermoid from an arachnoid cyst: restricted diffusion within an epidermoid generates ↑ SI (free diffusion within an arachnoid cyst leads to ↓ SI)
+†DWI allows differentiation of an epidermoid from an arachnoid cyst: restricted diffusion within an epidermoid generates &uarr; SI (free diffusion within an arachnoid cyst leads to &darr; SI)
 
 ‡Often asymptomatic
 
