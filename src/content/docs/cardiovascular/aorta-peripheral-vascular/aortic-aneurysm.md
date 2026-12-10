@@ -37,6 +37,23 @@ description: Diagnosis and interventions in aortic aneurysms
         - wall thickening &rarr; measured outer-to-outer
     - Aortic root diameter &rarr; sinus to sinus
 
+### Signs of impending rupture
+
+- thrombus fissuration
+- discontinuity in calcification
+- high attenuation crescent sign
+    - seen best on NCCT or T1
+- size &gt; 7 cm or growth &ge; 10 mm/year
+- reduced thrombus size
+
+### Signs of rupture
+
+- 'draped aorta' sign
+    - contour of aorta matches that of vertebra
+        - represents contained rupture
+- retroperitoneal haemorrhage
+- active contrast extravasation
+
 ### Assessment for endovascular treatment
 - TEVAR:
     - Proximal and distal aortic seal at least 2 cm
