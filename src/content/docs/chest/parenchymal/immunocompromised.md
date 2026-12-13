@@ -57,4 +57,4 @@ Lung transplant recipients
 | &gt; 4 months | Chronic rejection (BO and OP)<br>PTLD (< 1 year)<br>Recurrence (common in sarcoidosis) |
 :::
 
-## References
+## Further reading

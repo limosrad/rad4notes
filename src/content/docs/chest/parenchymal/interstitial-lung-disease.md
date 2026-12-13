@@ -8,7 +8,7 @@ description: ILDs
 ### European Respiratory Society 2025 classification
 
 | Interstitial patterns | Alveolar filling patterns |
-| --- |
+| --- | --- |
 | - UIP: usual interstitial pneumonia | - OP: organizing pneumonia |
 | - NSIP: non-specific interstitial pneumonia | - RB: respiratory bronchiolitis |
 | - BIP: bronchiolocentric interstitial pneumonia | - AMP: alveolar macrophage pneumonia<br>- old, desquamative interstitial pneumonia (DIP) |
@@ -48,7 +48,7 @@ They can be due to an identifiable cause or idiopathic.
 | LIP | Bilateral diffuse ground glass opacities with small centrilobular and subpleural nodules; thin walled cysts (in 70%) are classical |
 | OP | Subpleural and peribronchial consolidation or GGOs, occasionally with focal mass and nodule with air-space pattern; occasional reverse halo sign |
 | RB-ILD | Patchy and ill-defined ground glass centrilobular nodules in predominantly upper lobe distribution |
-| AMP | Confluent ground glass opacities in centrilobular distribution in mid and lower lobes with a peripheral predilection, often with reticulation; other findings – cysts, emphysema and fibrosis/ |
+| AMP | Confluent ground glass opacities in centrilobular distribution in mid and lower lobes with a peripheral predilection, often with reticulation; other findings – cysts, emphysema and fibrosis |
 | AEP and CEP | Acute: Multifocal and bilateral ground glass opacities and consolidation, septal and bronchovascular thickening, and mild effusionChronic: Progressive, migratory, recurrent peripheral and upper lung predominant non-segmental consolidation and ground glass opacities |
 
 ### Management

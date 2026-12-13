@@ -4,14 +4,14 @@ description: Imaging in priapism and erectile dysfunction
 ---
 
 ## Priapism
-Management (EAU 2026, AUA 2022):
 
 ### Definition
 - Prolonged erection for > 4 hours  
 
 ### Differentials
-:::
+:::differentials
 Ischaemic vs non-ischaemic priapism
+
 | Diagnosis | Ischaemic (95%) | Non-ischaemic (5%) |
 | --- | --- | --- |
 | History | Painful, rigid erection | Perineal or penile trauma; painless, fluctuating erection |
@@ -19,6 +19,7 @@ Ischaemic vs non-ischaemic priapism
 | Cavernosal ABG (after Doppler [EAU]) | Dark blood; hypoxia, hypercapnia and acidosis | Bright red blood; arterial blood gas values |
 | Management | Emergency | Elective |
 |  | Aspiration, irrigation, intra-cavernosal phenylephrine | Pudendal angiography ± embolisation |
+
 :::
 
 ## Penile Doppler in erectile dysfunction

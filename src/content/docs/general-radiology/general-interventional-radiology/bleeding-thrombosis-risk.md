@@ -34,7 +34,7 @@ description: Pre-procedural management of bleeding and thrombosis risk before IR
 
 | Drug / Class | Mechanism of Action	| Remarks |
 | --- | --- | --- |
-| Aspirin (COX-1 &#10060;) | COX-1 #10060; &rarr; thromboxane A2 synthesis&#10060; |  |
+| Aspirin (COX-1 &#10060;) | COX-1 &#10060; &rarr; thromboxane A2 synthesis &#10060; |  |
 | Clopidogrel, prasugrel | ADP P2Y12 receptor &#10060;, irreversible | Require conversion to active metabolite in liver |
 | Ticagrelor | ADP P2Y12 receptor &#10060;, reversible | No conversion reuired in liver |
 | Cangrelor | ADP P2Y12 &#10060;, reversible | IV formulation |
