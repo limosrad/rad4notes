@@ -26,7 +26,7 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
 
   <button
     type="button"
-    class="rad-header-button rad-sidebar-toggle rad-right-sidebar-toggle"
+    class="rad-header-button rad-sidebar-toggle"
     id="rad-toggle-right"
     aria-label="Hide page navigation"
     aria-pressed="true"
@@ -36,20 +36,18 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
   </button>
 
   <div class="rad-learning-controls">
-    <select id="rad-learning-mode" aria-label="Learning mode">
-      <option value="reference">Complete Reference</option>
-      <option value="trivia">Trivia</option>
-      <option value="differentials">Differentials</option>
-      <option value="mcq">MCQ</option>
-      <option value="custom">Custom Revision</option>
+    <select
+      id="rad-learning-mode"
+      aria-label="Learning mode"
+      title="Display the entire content of this page."
+    >
+      <option value="all" title="Display the entire content of this page.">All</option>
+      <option
+        value="revision"
+        title="Display only Trivia, Differentials, and MCQ sections."
+      >Revision</option>
+      <option value="mcqs" title="Display only MCQ sections.">MCQs</option>
     </select>
-
-    <fieldset id="rad-learning-categories" hidden>
-      <legend>Include categories</legend>
-      <label><input type="checkbox" value="trivia" checked /> Trivia</label>
-      <label><input type="checkbox" value="differentials" checked /> Differentials</label>
-      <label><input type="checkbox" value="mcq" /> MCQ</label>
-    </fieldset>
 
     <DefaultThemeSelect />
   </div>
@@ -57,23 +55,16 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
 
 <script>
   const MODE_KEY = 'rad4notes-learning-mode';
-  const CATEGORIES_KEY = 'rad4notes-learning-categories';
   const SIDEBAR_KEY = 'rad4notes-sidebar-preferences';
 
-  const VALID_MODES = ['reference', 'trivia', 'differentials', 'mcq', 'custom'];
-  const VALID_CATEGORIES = ['trivia', 'differentials', 'mcq'];
-  const DEFAULT_CATEGORIES = ['trivia', 'differentials'];
-
-  function readCategories() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(CATEGORIES_KEY) || 'null');
-      return Array.isArray(saved)
-        ? saved.filter((item) => VALID_CATEGORIES.includes(item))
-        : [...DEFAULT_CATEGORIES];
-    } catch {
-      return [...DEFAULT_CATEGORIES];
-    }
-  }
+  const VALID_MODES = ['all', 'revision', 'mcqs'];
+  const MODE_MIGRATIONS = new Map([
+    ['reference', 'all'],
+    ['trivia', 'revision'],
+    ['differentials', 'revision'],
+    ['mcq', 'mcqs'],
+    ['custom', 'revision'],
+  ]);
 
   function readSidebarPreferences() {
     const defaults = { left: true, right: true };
@@ -96,26 +87,23 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
     root.dataset.radLeftSidebarHidden = String(!preferences.left);
     root.dataset.radRightSidebarHidden = String(!preferences.right);
 
-    const leftButton = document.querySelector('#rad-toggle-left');
-    const rightButton = document.querySelector('#rad-toggle-right');
-
-    if (leftButton) {
+    document.querySelectorAll('#rad-toggle-left').forEach((leftButton) => {
       leftButton.setAttribute('aria-pressed', String(preferences.left));
       leftButton.setAttribute(
         'aria-label',
         preferences.left ? 'Hide contents sidebar' : 'Show contents sidebar',
       );
       leftButton.title = preferences.left ? 'Hide contents sidebar' : 'Show contents sidebar';
-    }
+    });
 
-    if (rightButton) {
+    document.querySelectorAll('#rad-toggle-right').forEach((rightButton) => {
       rightButton.setAttribute('aria-pressed', String(preferences.right));
       rightButton.setAttribute(
         'aria-label',
         preferences.right ? 'Hide page navigation' : 'Show page navigation',
       );
       rightButton.title = preferences.right ? 'Hide page navigation' : 'Show page navigation';
-    }
+    });
 
     try {
       localStorage.setItem(SIDEBAR_KEY, JSON.stringify(preferences));
@@ -177,6 +165,34 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
         group.removeAttribute('open');
       });
     });
+  }
+
+  function navigateSidebarPage(offset) {
+    const sidebar = Array.from(document.querySelectorAll('.sidebar-content')).find(
+      (element) => element.querySelector('a[aria-current="page"]'),
+    );
+    if (!sidebar) return false;
+
+    const links = Array.from(sidebar.querySelectorAll('a[href]'));
+    const currentIndex = links.findIndex(
+      (link) => link.getAttribute('aria-current') === 'page',
+    );
+    const target = links[currentIndex + offset];
+    if (!target) return false;
+
+    window.location.assign(target.href);
+    return true;
+  }
+
+  function isInteractiveTarget(target) {
+    return (
+      target instanceof Element &&
+      Boolean(
+        target.closest(
+          'input, textarea, select, button, a, [contenteditable]:not([contenteditable="false"]), [role="textbox"], [role="combobox"]',
+        ),
+      )
+    );
   }
 
   let mcqCounter = 0;
@@ -254,6 +270,21 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
         }
 
         submit.addEventListener('click', () => {
+          if (fieldset.disabled) {
+            fieldset.querySelectorAll('input[type="radio"]').forEach((radio) => {
+              radio.checked = false;
+            });
+            fieldset.disabled = false;
+            feedback.replaceChildren();
+            delete feedback.dataset.result;
+            optionLabels.forEach((label) => {
+              label.classList.remove('is-correct', 'is-incorrect');
+            });
+            if (explanation) explanation.hidden = true;
+            submit.textContent = 'Submit Answer';
+            return;
+          }
+
           const selected = fieldset.querySelector('input[type="radio"]:checked');
 
           if (!selected) {
@@ -289,21 +320,21 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
           });
 
           fieldset.disabled = true;
-          submit.disabled = true;
-          submit.textContent = 'Answer Submitted';
+          submit.textContent = 'Reset';
           if (explanation) explanation.hidden = false;
         });
       });
   }
 
-  function updateLearningContent(mode, categories) {
+  function updateLearningContent(mode) {
     const content = document.querySelector('.sl-markdown-content');
     if (!content) return;
 
     content.querySelector('.rad-learning-empty')?.remove();
-    if (mode === 'reference') return;
+    if (mode === 'all') return;
 
-    const selected = mode === 'custom' ? categories : [mode];
+    const selected =
+      mode === 'revision' ? ['trivia', 'differentials', 'mcq'] : ['mcq'];
     const matchingBlocks = Array.from(
       content.querySelectorAll('.rad-learning-block'),
     ).filter((block) =>
@@ -320,18 +351,13 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
     const heading = document.createElement('strong');
     const message = document.createElement('p');
 
-    if (mode === 'custom') {
-      heading.textContent = 'No selected learning material available';
+    if (mode === 'revision') {
+      heading.textContent = 'No revision material available';
       message.textContent =
-        'There are currently no entries in the selected categories for this topic.';
+        'There are currently no Trivia, Differentials, or MCQ entries for this topic.';
     } else {
-      const labels = {
-        trivia: 'Testable Trivia',
-        differentials: 'Differentials',
-        mcq: 'MCQs',
-      };
-      heading.textContent = `No ${labels[mode]} available`;
-      message.textContent = `There are currently no ${labels[mode]} entries for this topic.`;
+      heading.textContent = 'No MCQs available';
+      message.textContent = 'There are currently no MCQ entries for this topic.';
     }
 
     empty.append(heading, message);
@@ -341,82 +367,46 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
   function setLearningMode(mode) {
     if (!VALID_MODES.includes(mode)) return;
 
-    const categories = readCategories();
     try {
       localStorage.setItem(MODE_KEY, mode);
     } catch {}
 
     document.querySelectorAll('#rad-learning-mode').forEach((selector) => {
       selector.value = mode;
-    });
-    document.querySelectorAll('#rad-learning-categories').forEach((panel) => {
-      panel.hidden = mode !== 'custom';
+      selector.title = selector.selectedOptions[0]?.title || '';
     });
 
     document.documentElement.dataset.learningMode = mode;
-    document.documentElement.dataset.learningTypes = categories.join(' ');
-    updateLearningContent(mode, categories);
-  }
-
-  function setLearningCategories(sourceCheckbox) {
-    const currentPanel = sourceCheckbox.closest('#rad-learning-categories');
-    if (!currentPanel) return;
-
-    const current = Array.from(
-      currentPanel.querySelectorAll('input[type="checkbox"]'),
-    )
-      .filter((checkbox) => checkbox.checked)
-      .map((checkbox) => checkbox.value)
-      .filter((category) => VALID_CATEGORIES.includes(category));
-
-    try {
-      localStorage.setItem(CATEGORIES_KEY, JSON.stringify(current));
-      localStorage.setItem(MODE_KEY, 'custom');
-    } catch {}
-
-    // Synchronize all copies, including controls rendered later in the mobile drawer.
-    document.querySelectorAll('#rad-learning-categories').forEach((panel) => {
-      panel.hidden = false;
-      panel.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
-        checkbox.checked = current.includes(checkbox.value);
-      });
-    });
-    document.querySelectorAll('#rad-learning-mode').forEach((selector) => {
-      selector.value = 'custom';
-    });
-
-    document.documentElement.dataset.learningMode = 'custom';
-    document.documentElement.dataset.learningTypes = current.join(' ');
-    updateLearningContent('custom', current);
+    updateLearningContent(mode);
   }
 
   function initializeLearningMode() {
-    const categories = readCategories();
     const savedMode = localStorage.getItem(MODE_KEY);
-    const mode = VALID_MODES.includes(savedMode) ? savedMode : 'reference';
+    const mode = VALID_MODES.includes(savedMode)
+      ? savedMode
+      : MODE_MIGRATIONS.get(savedMode) || 'all';
+
+    if (mode !== savedMode) {
+      try {
+        localStorage.setItem(MODE_KEY, mode);
+      } catch {}
+    }
 
     // Set up every copy currently in the DOM. Interaction itself is delegated
     // from document, so controls inserted later by Starlight also work.
     document.querySelectorAll('#rad-learning-mode').forEach((selector) => {
       selector.value = mode;
-    });
-    document.querySelectorAll('#rad-learning-categories').forEach((panel) => {
-      panel.hidden = mode !== 'custom';
-      panel.querySelectorAll('input[type="checkbox"]').forEach((checkbox) => {
-        checkbox.checked = categories.includes(checkbox.value);
-      });
+      selector.title = selector.selectedOptions[0]?.title || '';
     });
 
     document.documentElement.dataset.learningMode = mode;
-    document.documentElement.dataset.learningTypes = categories.join(' ');
-    updateLearningContent(mode, categories);
+    updateLearningContent(mode);
     enhanceMcqs();
   }
 
   function initializeRad4NotesHeader() {
     moveHeaderControls();
     prepareSidebarNavigation();
-    initializeCollapseButton();
     initializeLearningMode();
     applySidebarPreferences(readSidebarPreferences());
   }
@@ -435,16 +425,39 @@ import DefaultThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro'
       const modeSelector = target.closest('#rad-learning-mode');
       if (modeSelector) {
         setLearningMode(modeSelector.value);
+      }
+    }, true);
+
+    document.addEventListener('keydown', (event) => {
+      if (
+        event.defaultPrevented ||
+        event.altKey ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.repeat ||
+        isInteractiveTarget(event.target)
+      ) {
         return;
       }
 
-      const categoryCheckbox = target.closest(
-        '#rad-learning-categories input[type="checkbox"]',
-      );
-      if (categoryCheckbox) {
-        setLearningCategories(categoryCheckbox);
+      if (event.key === 'ArrowRight') {
+        if (navigateSidebarPage(1)) event.preventDefault();
+        return;
       }
-    }, true);
+
+      if (event.key === 'ArrowLeft') {
+        if (navigateSidebarPage(-1)) event.preventDefault();
+        return;
+      }
+
+      if (event.code === 'Space') {
+        const scrollElement = document.scrollingElement || document.documentElement;
+        const isAtPageEnd =
+          window.scrollY + window.innerHeight >= scrollElement.scrollHeight - 1;
+        if (isAtPageEnd && navigateSidebarPage(1)) event.preventDefault();
+      }
+    });
 
     document.addEventListener('click', (event) => {
       const target = event.target;

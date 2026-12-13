@@ -187,33 +187,16 @@
 }
 
 /* Learning modes */
-html[data-learning-mode='trivia']
-.sl-markdown-content > :not(.rad-learning-block--trivia):not(.rad-learning-empty),
-html[data-learning-mode='differentials']
-.sl-markdown-content > :not(.rad-learning-block--differentials):not(.rad-learning-empty),
-html[data-learning-mode='mcq']
+html[data-learning-mode='revision']
+.sl-markdown-content > :not(.rad-learning-block--trivia):not(.rad-learning-block--differentials):not(.rad-learning-block--mcq):not(.rad-learning-empty),
+html[data-learning-mode='mcqs']
 .sl-markdown-content > :not(.rad-learning-block--mcq):not(.rad-learning-empty) {
   display: none !important;
 }
 
-html[data-learning-mode='trivia'] .right-sidebar,
-html[data-learning-mode='differentials'] .right-sidebar,
-html[data-learning-mode='mcq'] .right-sidebar,
-html[data-learning-mode='custom'] .right-sidebar {
+html[data-learning-mode='revision'] .right-sidebar,
+html[data-learning-mode='mcqs'] .right-sidebar {
   display: none !important;
-}
-
-html[data-learning-mode='custom'] .sl-markdown-content > :not(.rad-learning-empty) {
-  display: none !important;
-}
-
-html[data-learning-mode='custom'][data-learning-types~='trivia']
-.sl-markdown-content > .rad-learning-block--trivia,
-html[data-learning-mode='custom'][data-learning-types~='differentials']
-.sl-markdown-content > .rad-learning-block--differentials,
-html[data-learning-mode='custom'][data-learning-types~='mcq']
-.sl-markdown-content > .rad-learning-block--mcq {
-  display: block !important;
 }
 
 .rad-learning-empty {
@@ -301,31 +284,6 @@ html[data-learning-mode='custom'][data-learning-types~='mcq']
   font-size: 0.85rem;
   cursor: pointer;
 }
-
-#rad-learning-categories {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.7rem;
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: 0.8rem;
-}
-
-#rad-learning-categories[hidden] { display: none; }
-#rad-learning-categories legend { display: none; }
-
-#rad-learning-categories label {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-#rad-learning-categories input { accent-color: var(--sl-color-accent); }
 
 .rad-header-button {
   box-sizing: border-box;
@@ -594,10 +552,6 @@ html[data-learning-mode='custom'][data-learning-types~='mcq']
 /* Starlight does not normally show the right TOC at tablet widths. */
 @media (min-width: 50rem) and (max-width: 71.999rem) {
   #rad-toggle-right { display: none !important; }
-
-  html[data-rad-left-sidebar-hidden='true'] .main-frame {
-    padding-inline-start: 0 !important;
-  }
 }
 
 /* Wide desktop: allow the custom right-hand TOC toggle as well. */
@@ -640,7 +594,6 @@ html[data-learning-mode='custom'][data-learning-types~='mcq']
 
   .title-wrapper > a { margin-right: 0.15rem !important; }
 
-  /* Give Custom Revision's category checkboxes their own visible row. */
   .rad-header-controls {
     width: 100%;
     min-width: 0;
@@ -661,22 +614,6 @@ html[data-learning-mode='custom'][data-learning-types~='mcq']
     min-width: 0;
   }
 
-  #rad-learning-categories:not([hidden]) {
-    display: flex !important;
-    flex: 1 0 100%;
-    width: 100%;
-    min-width: 0;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.45rem 0.75rem;
-    padding: 0.25rem 0 0.4rem;
-    white-space: normal;
-  }
-
-  #rad-learning-categories label {
-    white-space: nowrap;
-    font-size: 0.78rem;
-  }
 }
 
 /* General responsive refinements */
@@ -691,7 +628,6 @@ html[data-learning-mode='custom'][data-learning-types~='mcq']
   .sl-markdown-content th,
   .sl-markdown-content td { padding: 0.5rem; }
   #rad-learning-mode { max-width: 9rem; font-size: 0.75rem; }
-  #rad-learning-categories { gap: 0.4rem; font-size: 0.7rem; }
   .home-lead { font-size: 1rem; }
 }
 
