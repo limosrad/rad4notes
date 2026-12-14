@@ -152,6 +152,12 @@ export const sidebar = [
                   items: [
                     { autogenerate: { directory: 'hepatopancreatobiliary/spleen' } }
                   ]
+                },
+                {
+                  label: 'Paediatric Hepatopancreatobiliary',
+                  items: [
+                    { autogenerate: { directory: 'hepatopancreatobiliary/paediatric-hbp' } }
+                  ]
                 }
               ],
             },
