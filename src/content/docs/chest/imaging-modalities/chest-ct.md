@@ -73,5 +73,5 @@ Many different protocols are used for different purposes.
 
 ## Further Reading
 
-
-
+1. [Imaging protocols for CT chest: A recommendation in IJRI (2019)](https://doi.org/10.4103/ijri.IJRI_34_19)
+2. [Optimal Approach to Performing and Reporting Computed Tomography Angiography for Suspected Acute Pulmonary Embolism in Radiology (2025)](https://doi.org/10.1148/radiol.243833)

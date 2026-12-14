@@ -9,6 +9,17 @@ description: Common patterns on chest radiograph in congenital heart disease
 ![Congenital heart disease classification](/rad4notes/images/flowcharts/congenital-heart-disease-classification.svg)
 :::
 
+### Named signs of congenital heart disease on radiograph
+
+| Sign | CHD |
+| --- | --- |
+| Boot shaped heart | Tetrology of Fallot |
+| Egg on string | TGV |
+| Box shaped heart | Ebstein anomaly |
+| Snowman heart | Obstructed supracardiac TAPVC |
+| Figure of 3 sign | Aortic coarctation |
+| Scimitar sign | PAPVR |
+
 ## Cyanotic congenital heart disease
 
 ### Causes of cyanosis
@@ -22,7 +33,7 @@ Occurs when deoxygenated blood enters systemic circulation (**right-to-left shun
     - Truncus: common outflow of RV and LV
 
 ### Causes of decreased pulmonary blood flow
-Presence of right atrial or ventricular outlet obstruction will cause decrease in blood flow into pulmonary arteries.
+RA or RVOT obstruction &rarr; &darr; pulmonary blood flow
 - Tetrology of Fallot (RVOT obstruction)
 - Tricuspid atresia (tricuspid valve obstruction)
 - Pulmonary stenosis (severe)
