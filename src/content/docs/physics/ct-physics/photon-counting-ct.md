@@ -17,8 +17,8 @@ sidebar:
     - Light photons require detector partitioning to avoid detector crosstalk
         - Dead space &rarr; &darr; dose inefficiency
 - Photon counting CT
-    - X-rays &rarr; light photons
-    
+    - X-rays &rarr; electric signals
+    - Individual photons &rarr; 
 
 ### PCCT technology
 
