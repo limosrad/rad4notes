@@ -69,8 +69,8 @@ Intraventricular tumours:
     - Giant cell subependymal astrocytoma (tuberous sclerosis)
 - Neuronal and mixed neuronal/glial tumours:
     - Ganglioglioma, gangliocytoma
-    - Desmoplastic infantile ganglioglioma
-    - Dysembryoplastic neuroepithelial tumour
+    - Desmoplastic infantile ganglioglioma (DIG)
+    - Dysembryoplastic neuroepithelial tumour (DNET)
 - Germ cell tumours
 
 ### Adult supratentorial
